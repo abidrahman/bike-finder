@@ -1,0 +1,18 @@
+{
+  "name": "bike-finder",
+  "version": "0.2.0",
+  "private": true,
+  "description": "No-install local CLI mini app for finding and scoring used bike deals from Facebook Marketplace.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "demo": "node src/index.js --demo",
+    "reprocess": "node src/index.js --reprocess",
+    "review": "node src/index.js --review",
+    "check": "node --check src/index.js && node --check src/facebook-collector-snippet.js",
+    "typecheck": "npm run check"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

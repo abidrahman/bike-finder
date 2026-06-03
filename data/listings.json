@@ -1,0 +1,3116 @@
+[
+  {
+    "listing": {
+      "url": "https://www.facebook.com/marketplace/item/1721357262224553/",
+      "source": "facebook",
+      "title": "Specialized Roubaix Bike",
+      "price": 200,
+      "location": "Mill Creek, WA",
+      "listedAgeText": "Listed 19 hours ago in Mill Creek, WA",
+      "imageUrl": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/714204034_4434435646843886_1698297415543768393_n.jpg?stp=c89.0.540.540a_dst-jpg_p180x540_tt6&_nc_cat=107&ccb=1-7&_nc_sid=92e707&_nc_ohc=5u9NGdmQEYoQ7kNvwGxK2Cq&_nc_oc=AdqqqYI0hNFJjqa0B1mclmRprRO0T1kx3D85aLGZVMHkiXNtw26uSqfDhbkf2bm7_dk&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=kzbDgszhf8uBCJt_yesFLg&_nc_ss=7b2a8&oh=00_Af-v17L_EDnnQl-ixGz9a9t8mERzjDEtpVwjSmDSvnD3EQ&oe=6A24DEE8",
+      "cardText": "$200 Specialized Roubaix Bike Mill Creek, WA",
+      "discoveredAt": "2026-06-02T15:32:07.319Z",
+      "description": "Message again\nType\nRoad bike\nBrand\nSpecialised\nWheel size\n700c\n2006 or 2007 Specialized Roubaix E5 SLX size M or 54cm. Shimano 105 shifters and derailleur. Mavic opensport wheels. Comes with Shimano Ultegra pedals, saddle bag, and 2 carbon bottle cages.\nMill Creek, WA · Location is approximate",
+      "coreText": "Specialized Roubaix Bike Message again Type Road bike Brand Specialised Wheel size 700c 2006 or 2007 Specialized Roubaix E5 SLX size M or 54cm. Shimano 105 shifters and derailleur. Mavic opensport wheels. Comes with Shimano Ultegra pedals, saddle bag, and 2 carbon bottle cages. Mill Creek, WA · Location is approximate Specialized Roubaix Bike $200 Listed 19 hours ago in Mill Creek, WA Door pick-up Message again Details Condition Used – good Type Road bike Brand Specialised Wheel size 700c 2006 or 2007 Specialized Roubaix E5 SLX size M or 54cm. Shimano 105 shifters and derailleur. Mavic opensport wheels. Comes with Shimano Ultegra pedals, saddle bag, and 2 carbon bottle cages. Mill Creek, WA · Location is approximate $200 Specialized Roubaix Bike Mill Creek, WA",
+      "rawText": " \n1 unread chats\n1\nMarketplace\nBrowse all\nJobs\nNotifications\nInbox\nMarketplace access\nBuying\nSelling\nCreate new listing\nCreate multiple listings\nLocation\nSeattle, Washington\n \n · Within 20 mi\nCategories\nVehicles\nProperty for rent\nClassifieds\nClothing\nElectronics\nEntertainment\nFamily\nFree stuff\nGarden and outdoors\nHobbies\nHome goods\nHome improvement supplies\nMusical instruments\nOffice supplies\nPet supplies\nProperty for sale\nSporting goods\nToys and games\nBuy-and-sell groups\nSpecialized Roubaix Bike\n$200\nListed 19 hours ago in Mill Creek, WA\n﻿Door pick-up\nMessage again\nDetails\nCondition\nUsed – good\nType\nRoad bike\nBrand\nSpecialised\nWheel size\n700c\n2006 or 2007 Specialized Roubaix E5 SLX size M or 54cm. Shimano 105 shifters and derailleur. Mavic opensport wheels. Comes with Shimano Ultegra pedals, saddle bag, and 2 carbon bottle cages. \nMill Creek, WA · Location is approximate\nSeller information\nSeller details\nMark Nermo\nJoined Facebook in 2010\nMessage again\nToday's picks\nSeattle\n \n · 20 mi\n$200\nRoad Bike women 16 speed 47cm\nIssaquah, WA\nJust listed\n$250\nSpecialized Road Bike\nSeattle, WA\nJust listed\nPending\n \n·\n$12\nShimano SPD pedals\nRenton, WA\n$300\nSTP training time is here! Specialized Dolce women’s bike. Ultralight frame, carbon fiber forks.\nYelm, WA\n$200\nSpecialized road bike\nEverett, WA\n$250\nSpecialized Allez Road Bike\nLake Stevens, WA\nJust listed\n$300\nTrek Alpha 1.5\nPuyallup, WA\nJust listed\n$275\nFuji Ace 650 Kids youth Road bike 27.5\nRedmond, WA\n$250\nSpecialized Allez road bike\nEphrata, WA\n$400\nFelt Triathlon Bike\nSeattle, WA\nJust listed\n$280\nSpecialized Sequoia Comp Road Bike\nEverett, WA\n$190\nBike\nSeattle, WA\nJust listed\n$200\nSpecialized Roubaix Bike\nMill Creek, WA\n$250\nRaleigh EC 70x\nSeattle, WA\n$230\n2010 Cannondale CAAD8\nYakima, WA\n$350\nFuji Roubaix (58CM)\nSeattle, WA\n$250\nScattante w670 road bike\nSeattle, WA\n$325\nWomen’s 2009 Trek 2.1\nSeattle, WA\n$260\nRoad Bike ($260 OBO)\nSeattle, WA\n$280\nFuji Roubaix Road Bike - Size XXS (46cm) | Great Condition!\nFederal Way, WA",
+      "sellerName": "Mark Nermo",
+      "detailStatus": "loaded",
+      "detailQuality": "title visible, price visible, 6 detail marker(s)",
+      "detailedAt": "2026-06-02T15:32:52.849Z",
+      "itemClassification": {
+        "include": true,
+        "type": "complete_bike",
+        "confidence": 0.9,
+        "reason": "Contains complete-bike wording or rideable-bike details."
+      }
+    },
+    "analysis": {
+      "category": "road",
+      "categoryConfidence": 0.88,
+      "brand": "Specialized",
+      "model": "Roubaix",
+      "modelFamily": "roubaix",
+      "year": 2006,
+      "material": "carbon",
+      "frameSizeCm": 54,
+      "wheelSize": "700c",
+      "brakeType": "unknown",
+      "drivetrain": {
+        "label": "Shimano 105",
+        "family": "Shimano",
+        "level": 6,
+        "valueMultiplier": 1.08,
+        "regex": {}
+      },
+      "comparableIdentity": "2006 Specialized roubaix Shimano 105 carbon road",
+      "conditionSignals": [],
+      "positiveSignals": [
+        "road drivetrain keywords",
+        "trainer-friendly wheel size"
+      ],
+      "riskSignals": [],
+      "issues": [],
+      "repairEstimate": {
+        "items": [],
+        "low": 0,
+        "high": 0,
+        "mid": 0,
+        "risk": "none",
+        "notes": [
+          "No explicit repair items detected; still budget for a safety check if maintenance history is unknown."
+        ]
+      },
+      "fitAssessment": {
+        "score": 95,
+        "label": "Likely good size match",
+        "notes": [
+          "Estimated road-bike target: about 56cm, with personal fit variation.",
+          "Detected 54cm frame."
+        ]
+      },
+      "useCaseAssessment": {
+        "commuteScore": 72,
+        "triathlonScore": 78,
+        "trainerScore": 91,
+        "overallScore": 83.25,
+        "notes": [
+          "Road bikes are strong for beginner triathlon/trainer use and workable for commuting if fit/tires are practical.",
+          "Wheel/axle clues suggest trainer compatibility is worth checking."
+        ]
+      },
+      "summary": "2006 Specialized Roubaix appears to be a road listing with no explicit repair issues detected. Use-case score: 83/100.",
+      "itemClassification": {
+        "include": true,
+        "type": "complete_bike",
+        "confidence": 0.9,
+        "reason": "Contains complete-bike wording or rideable-bike details."
+      },
+      "qualityFlags": []
+    },
+    "comparable": {
+      "version": 3,
+      "query": "2006 Specialized roubaix Shimano 105 used bike sold price",
+      "profile": {
+        "identity": "2006 Specialized roubaix Shimano 105 carbon road",
+        "identityKey": "2006|specialized|roubaix|road|carbon|shimano 105|unknown",
+        "brand": "Specialized",
+        "model": "Roubaix",
+        "modelFamily": "roubaix",
+        "year": 2006,
+        "category": "road",
+        "material": "carbon",
+        "drivetrainLevel": 6,
+        "drivetrainLabel": "Shimano 105",
+        "brakeType": "unknown",
+        "itemType": "complete_bike",
+        "tokens": {}
+      },
+      "searchUrls": [
+        "https://duckduckgo.com/?q=2006%20Specialized%20roubaix%20Shimano%20105%20used%20bike%20sold%20price",
+        "https://www.ebay.com/sch/i.html?_nkw=2006%20Specialized%20roubaix%20Shimano%20105%20used%20bike%20sold%20price&LH_Sold=1&LH_Complete=1",
+        "https://www.bicyclebluebook.com/value-guide/search/?content=2006%20Specialized%20roubaix%20Shimano%20105%20used%20bike%20sold%20price",
+        "https://www.pinkbike.com/buysell/list/?q=2006%20Specialized%20roubaix%20Shimano%20105%20used%20bike%20sold%20price",
+        "https://www.facebook.com/marketplace/search/?query=2006+Specialized+roubaix+Shimano+105+used+bike+sold+price&exact=false&radius=15",
+        "https://offerup.com/search?q=2006%20Specialized%20roubaix%20Shimano%20105%20used%20bike%20sold%20price",
+        "https://www.theproscloset.com/search?q=2006%20Specialized%20roubaix%20Shimano%20105%20used%20bike%20sold%20price",
+        "https://buycycle.com/en-us/search?query=2006%20Specialized%20roubaix%20Shimano%20105%20used%20bike%20sold%20price",
+        "https://www.google.com/search?q=2006%20Specialized%20roubaix%20Shimano%20105%20used%20bike%20sold%20price%20site%3Acraigslist.org%20bicycle",
+        "https://99spokes.com/search?query=2006%20Specialized%20roubaix%20Shimano%20105%20used%20bike%20sold%20price"
+      ],
+      "observedPrices": [
+        264
+      ],
+      "estimatedMarketValueLow": 264,
+      "estimatedMarketValueHigh": 685,
+      "estimatedMarketValueMid": 534,
+      "confidence": "low-medium",
+      "compSummary": {
+        "candidateCount": 4,
+        "nonHeuristicCount": 1,
+        "exactMatchCount": 0,
+        "strongMatchCount": 0,
+        "soldCount": 0,
+        "totalWeight": 0.41,
+        "sourceCounts": {
+          "local_active": 1,
+          "heuristic": 3
+        }
+      },
+      "comparableCandidates": [
+        {
+          "title": "Specialized road bike",
+          "sourceType": "local_active",
+          "rawPrice": 300,
+          "normalizedPrice": 264,
+          "matchScore": 41,
+          "weight": 0.407,
+          "url": "https://www.facebook.com/marketplace/item/1499048521952265/",
+          "note": "Adjusted $300 → $264 for local_active."
+        },
+        {
+          "title": "Heuristic midpoint estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 685,
+          "normalizedPrice": 685,
+          "matchScore": 56,
+          "weight": 0.36
+        },
+        {
+          "title": "Heuristic low estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 534,
+          "normalizedPrice": 534,
+          "matchScore": 52,
+          "weight": 0.22
+        },
+        {
+          "title": "Heuristic high estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 836,
+          "normalizedPrice": 836,
+          "matchScore": 52,
+          "weight": 0.22
+        }
+      ],
+      "sources": [
+        {
+          "label": "Heuristic value model",
+          "url": "local://heuristic-value-model",
+          "snippet": "Heuristic model from category=road, brand=Specialized, model=roubaix, drivetrain=Shimano 105, material=carbon, year=2006; asking price is not used as a market-value anchor.",
+          "prices": [
+            534,
+            685,
+            836
+          ]
+        },
+        {
+          "label": "Current-run local asking comp",
+          "url": "https://www.facebook.com/marketplace/item/1499048521952265/",
+          "snippet": "Specialized road bike — $264 (local_active_current_run; match 41%)",
+          "prices": [
+            264
+          ]
+        },
+        {
+          "label": "DuckDuckGo HTML search",
+          "url": "https://duckduckgo.com/html/?q=2006%20Specialized%20roubaix%20Shimano%20105%20used%20bike%20sold%20price",
+          "snippet": "Fetch blocked or failed: fetch failed"
+        }
+      ],
+      "notes": [
+        "1 non-heuristic comparable(s) used after source weighting and outlier checks; confidence is low-medium.",
+        "Active asking comps are discounted toward likely sale value; retailer/certified-used prices are discounted because they include service/warranty margin.",
+        "Heuristic model from category=road, brand=Specialized, model=roubaix, drivetrain=Shimano 105, material=carbon, year=2006; asking price is not used as a market-value anchor."
+      ],
+      "fetchedAt": "2026-06-02T00:05:34.644Z"
+    },
+    "score": {
+      "total": 100,
+      "rawTotal": 100,
+      "label": "Excellent deal candidate",
+      "dealGrade": "good",
+      "dealLabel": "Good deal",
+      "dealRatio": 0.5,
+      "valueScore": 90,
+      "useFitScore": 83,
+      "sizeFitScore": 95,
+      "repairScore": 95,
+      "riskScore": 90,
+      "effectiveCostLow": 200,
+      "effectiveCostHigh": 200,
+      "effectiveCostMid": 200,
+      "marketValueForScoring": 399,
+      "estimatedSavingsLow": 64,
+      "estimatedSavingsMid": 199,
+      "estimatedSavingsHigh": 485,
+      "scoreCaps": [],
+      "reasons": [
+        "Good deal signal: repair-adjusted midpoint $200 is below confidence-adjusted market value $399.",
+        "Repair-adjusted midpoint $200 is meaningfully below confidence-adjusted market value $399.",
+        "Strong fit for your commute/road/tri/trainer use case.",
+        "Size looks promising: Likely good size match.",
+        "Positive signals: road drivetrain keywords, trainer-friendly wheel size."
+      ],
+      "cautions": [],
+      "questionsForSeller": [
+        "What is the exact frame size, and how tall was the rider?",
+        "Is the bike currently rideable and safe to test ride?",
+        "Any crashes, frame cracks, dents, or carbon damage?",
+        "When were the chain, tires, brake pads, and cables last replaced?",
+        "Do the gears shift through every gear and do both brakes work well?",
+        "Can you share the serial number or proof of ownership before meeting?",
+        "Would clip-on aero bars fit safely on the handlebar, and is the fit comfortable in an aero position?"
+      ],
+      "buyerBucket": {
+        "id": "buy_now",
+        "label": "Buy-now shortlist",
+        "rank": 4,
+        "reason": "Usable bike, good fit signals, acceptable risk, and credible under-market value."
+      },
+      "buyerPriority": 513
+    },
+    "curation": {
+      "status": "keep",
+      "decidedAt": "2026-06-02T00:22:56.607Z",
+      "carriedForward": false
+    }
+  },
+  {
+    "listing": {
+      "url": "https://www.facebook.com/marketplace/item/1002795928927036/",
+      "source": "facebook",
+      "title": "Trek OCLV Carbon Road Bike",
+      "price": 350,
+      "location": "Tacoma, WA",
+      "listedAgeText": "Listed 13 hours ago in Tacoma, WA",
+      "imageUrl": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/712153090_1749020442752599_2412266566653660268_n.jpg?stp=c89.0.540.540a_dst-jpg_p180x540_tt6&_nc_cat=100&ccb=1-7&_nc_sid=92e707&_nc_ohc=BbKp2bqv8-oQ7kNvwHuiXex&_nc_oc=AdrgKuo0hunuEC1nOQgWTBS6DNkiaOhJ6MZ3kKIYkA-IKAtNMKijQFteQR34-KgSnOI&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=CWeROQWujrJqg0-HW-aIcg&_nc_ss=7b2a8&oh=00_Af7Gb7jobYS_mIu46Y3zbmJfoPBsN5lCd_7fo2xFLV4Peg&oe=6A20D7C0",
+      "cardText": "$350 Trek OCLV Carbon Road Bike Tacoma, WA",
+      "discoveredAt": "2026-05-30T16:51:16.668Z",
+      "description": "Reliable Trek OCLV Carbon road bike. Frame is carbon. Has Shimano Ultegra components for shifting and braking. Forte crankset is on it. Bontrager wheels are with 700x23 blue tires. Vitesse saddle is on the bike. Includes water bottle cage.\nTacoma, WA · Location is approximate",
+      "coreText": "Trek OCLV Carbon Road Bike Reliable Trek OCLV Carbon road bike. Frame is carbon. Has Shimano Ultegra components for shifting and braking. Forte crankset is on it. Bontrager wheels are with 700x23 blue tires. Vitesse saddle is on the bike. Includes water bottle cage. Tacoma, WA · Location is approximate Trek OCLV Carbon Road Bike $350 Listed 13 hours ago in Tacoma, WA Message Details Condition Used – fair Reliable Trek OCLV Carbon road bike. Frame is carbon. Has Shimano Ultegra components for shifting and braking. Forte crankset is on it. Bontrager wheels are with 700x23 blue tires. Vitesse saddle is on the bike. Includes water bottle cage. Tacoma, WA · Location is approximate $350 Trek OCLV Carbon Road Bike Tacoma, WA",
+      "rawText": " \n2 unread chats\n2\nNumber of unread notifications\n1\nMarketplace\nBrowse all\nNotifications\nInbox\nMarketplace access\nBuying\nSelling\nCreate new listing\nCreate multiple listings\nLocation\nSeattle, Washington\n \n · Within 20 mi\nCategories\nVehicles\nProperty for rent\nClassifieds\nClothing\nElectronics\nEntertainment\nFamily\nFree stuff\nGarden and outdoors\nHobbies\nHome goods\nHome improvement supplies\nMusical instruments\nOffice supplies\nPet supplies\nProperty for sale\nSporting goods\nToys and games\nBuy-and-sell groups\nTrek OCLV Carbon Road Bike\n$350\nListed 13 hours ago in Tacoma, WA\nMessage\nDetails\nCondition\nUsed – fair\nReliable Trek OCLV Carbon road bike. Frame is carbon. Has Shimano Ultegra components for shifting and braking. Forte crankset is on it. Bontrager wheels are with 700x23 blue tires. Vitesse saddle is on the bike. Includes water bottle cage.\nTacoma, WA · Location is approximate\nSeller information\nSeller details\nOksana Iatsiuk\nVery responsive on Marketplace\nJoined Facebook in 2012\nSend seller a message\nSend\nToday's picks\nSeattle\n \n · 20 mi\n$200\nSpecialized road bike\nEverett, WA\nJust listed\n$399\n2010 Specialized Allez Elite Compact (58 cm)\nWoodinville, WA\nFREE\n2023 Wahoo KICKR SNAP Smart Indoor Cycling/Bike Trainer and Floor Mat\nSeattle, WA\n$250\nSpecialized Allez Road Bike\nLake Stevens, WA\nJust listed\nFREE\nWant To Trade Trek Domane Al 2 Gen 4\nSeattle, WA\n$16,595\n2014 Honda civic EX-L Sedan 4D\nYakima, WA\n101K miles\n$260\nRoad Bike ($260 OBO)\nSeattle, WA\nJust listed\n$180\nSpecialized Allez\nPortland, OR\n$190\nBike\nSeattle, WA\nJust listed\n$850\nTrek Bicycle Domane AL2 with Equips\nSeattle, WA\n$250\nNishiki Prestige Bike (63”)\nSeattle, WA\n$400\nFelt Triathlon Bike\nSeattle, WA\n$2,000\n2004 Subaru outback H6 VDC Wagon 4D\nBothell, WA\n305K miles\n$450\nWahoo Kickr trainer with mat and stand - great condition\nIssaquah, WA\n$220\nTriban silver road bike\nRedmond, WA\n$200\n2 Cyclocross 18-speed bikes\nMercer Island, WA\n$250\nThe Co-op Adv 3.1\nSeattle, WA\n$250\nSpecialized Allez road bike\nEphrata, WA",
+      "sellerName": "Oksana Iatsiuk",
+      "detailStatus": "loaded",
+      "detailQuality": "title visible, price visible, 5 detail marker(s)",
+      "detailedAt": "2026-05-30T16:52:16.379Z",
+      "itemClassification": {
+        "include": true,
+        "type": "complete_bike",
+        "confidence": 0.9,
+        "reason": "Contains complete-bike wording or rideable-bike details."
+      }
+    },
+    "analysis": {
+      "category": "road",
+      "categoryConfidence": 0.6,
+      "brand": "Trek",
+      "model": "OCLV Carbon Reliable Trek OCLV",
+      "modelFamily": "oclv carbon reliable",
+      "material": "carbon",
+      "brakeType": "unknown",
+      "drivetrain": {
+        "label": "Shimano Ultegra",
+        "family": "Shimano",
+        "level": 8,
+        "valueMultiplier": 1.25,
+        "regex": {}
+      },
+      "comparableIdentity": "Trek oclv carbon reliable Shimano Ultegra carbon road",
+      "conditionSignals": [],
+      "positiveSignals": [
+        "road drivetrain keywords"
+      ],
+      "riskSignals": [],
+      "issues": [],
+      "repairEstimate": {
+        "items": [],
+        "low": 0,
+        "high": 0,
+        "mid": 0,
+        "risk": "none",
+        "notes": [
+          "No explicit repair items detected; still budget for a safety check if maintenance history is unknown."
+        ]
+      },
+      "fitAssessment": {
+        "score": 58,
+        "label": "No size listed",
+        "notes": [
+          "Estimated road-bike target: about 56cm, with personal fit variation.",
+          "Ask seller for frame size and rider height before visiting."
+        ]
+      },
+      "useCaseAssessment": {
+        "commuteScore": 72,
+        "triathlonScore": 78,
+        "trainerScore": 86,
+        "overallScore": 80.5,
+        "notes": [
+          "Road bikes are strong for beginner triathlon/trainer use and workable for commuting if fit/tires are practical."
+        ]
+      },
+      "summary": "Trek OCLV Carbon Reliable Trek OCLV appears to be a road listing with no explicit repair issues detected. Use-case score: 81/100.",
+      "itemClassification": {
+        "include": true,
+        "type": "complete_bike",
+        "confidence": 0.9,
+        "reason": "Contains complete-bike wording or rideable-bike details."
+      },
+      "qualityFlags": [
+        {
+          "label": "Missing size",
+          "level": "warn"
+        }
+      ]
+    },
+    "comparable": {
+      "version": 3,
+      "query": "Trek oclv carbon reliable Shimano Ultegra used bike sold price",
+      "profile": {
+        "identity": "Trek oclv carbon reliable Shimano Ultegra carbon road",
+        "identityKey": "trek|oclv carbon reliable|road|carbon|shimano ultegra|unknown",
+        "brand": "Trek",
+        "model": "OCLV Carbon Reliable Trek OCLV",
+        "modelFamily": "oclv carbon reliable",
+        "category": "road",
+        "material": "carbon",
+        "drivetrainLevel": 8,
+        "drivetrainLabel": "Shimano Ultegra",
+        "brakeType": "unknown",
+        "itemType": "complete_bike",
+        "tokens": {}
+      },
+      "searchUrls": [
+        "https://duckduckgo.com/?q=Trek%20oclv%20carbon%20reliable%20Shimano%20Ultegra%20used%20bike%20sold%20price",
+        "https://www.ebay.com/sch/i.html?_nkw=Trek%20oclv%20carbon%20reliable%20Shimano%20Ultegra%20used%20bike%20sold%20price&LH_Sold=1&LH_Complete=1",
+        "https://www.bicyclebluebook.com/value-guide/search/?content=Trek%20oclv%20carbon%20reliable%20Shimano%20Ultegra%20used%20bike%20sold%20price",
+        "https://www.pinkbike.com/buysell/list/?q=Trek%20oclv%20carbon%20reliable%20Shimano%20Ultegra%20used%20bike%20sold%20price",
+        "https://www.facebook.com/marketplace/search/?query=Trek+oclv+carbon+reliable+Shimano+Ultegra+used+bike+sold+price&exact=false&radius=15",
+        "https://offerup.com/search?q=Trek%20oclv%20carbon%20reliable%20Shimano%20Ultegra%20used%20bike%20sold%20price",
+        "https://www.theproscloset.com/search?q=Trek%20oclv%20carbon%20reliable%20Shimano%20Ultegra%20used%20bike%20sold%20price",
+        "https://buycycle.com/en-us/search?query=Trek%20oclv%20carbon%20reliable%20Shimano%20Ultegra%20used%20bike%20sold%20price",
+        "https://www.google.com/search?q=Trek%20oclv%20carbon%20reliable%20Shimano%20Ultegra%20used%20bike%20sold%20price%20site%3Acraigslist.org%20bicycle",
+        "https://99spokes.com/search?query=Trek%20oclv%20carbon%20reliable%20Shimano%20Ultegra%20used%20bike%20sold%20price"
+      ],
+      "observedPrices": [
+        440
+      ],
+      "estimatedMarketValueLow": 440,
+      "estimatedMarketValueHigh": 1376,
+      "estimatedMarketValueMid": 1274,
+      "confidence": "low-medium",
+      "compSummary": {
+        "candidateCount": 4,
+        "nonHeuristicCount": 1,
+        "exactMatchCount": 0,
+        "strongMatchCount": 0,
+        "soldCount": 0,
+        "totalWeight": 0.34,
+        "sourceCounts": {
+          "local_active_history": 1,
+          "heuristic": 3
+        }
+      },
+      "comparableCandidates": [
+        {
+          "title": "Heuristic midpoint estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 1274,
+          "normalizedPrice": 1274,
+          "matchScore": 56,
+          "weight": 0.36
+        },
+        {
+          "title": "Trek Madone 6.5 Pro - carbon frame and wheels",
+          "sourceType": "local_active_history",
+          "rawPrice": 500,
+          "normalizedPrice": 440,
+          "matchScore": 39,
+          "weight": 0.343,
+          "url": "https://www.facebook.com/marketplace/item/799896056387808/",
+          "note": "Adjusted $500 → $440 for local_active_history."
+        },
+        {
+          "title": "Heuristic low estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 994,
+          "normalizedPrice": 994,
+          "matchScore": 52,
+          "weight": 0.22
+        },
+        {
+          "title": "Heuristic high estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 1554,
+          "normalizedPrice": 1554,
+          "matchScore": 52,
+          "weight": 0.22
+        }
+      ],
+      "sources": [
+        {
+          "label": "Heuristic value model",
+          "url": "local://heuristic-value-model",
+          "snippet": "Heuristic model from category=road, brand=Trek, model=oclv carbon reliable, drivetrain=Shimano Ultegra, material=carbon, year=unknown; asking price is not used as a market-value anchor.",
+          "prices": [
+            994,
+            1274,
+            1554
+          ]
+        },
+        {
+          "label": "Previous Bike Finder asking comp",
+          "url": "https://www.facebook.com/marketplace/item/799896056387808/",
+          "snippet": "Trek Madone 6.5 Pro - carbon frame and wheels — $440 (local_active_history; match 39%)",
+          "prices": [
+            440
+          ]
+        },
+        {
+          "label": "DuckDuckGo HTML search",
+          "url": "https://duckduckgo.com/html/?q=Trek%20oclv%20carbon%20reliable%20Shimano%20Ultegra%20used%20bike%20sold%20price",
+          "snippet": "Fetch blocked or failed: fetch failed"
+        }
+      ],
+      "notes": [
+        "1 non-heuristic comparable(s) used after source weighting and outlier checks; confidence is low-medium.",
+        "Active asking comps are discounted toward likely sale value; retailer/certified-used prices are discounted because they include service/warranty margin.",
+        "Heuristic model from category=road, brand=Trek, model=oclv carbon reliable, drivetrain=Shimano Ultegra, material=carbon, year=unknown; asking price is not used as a market-value anchor."
+      ],
+      "fetchedAt": "2026-05-30T17:03:31.728Z"
+    },
+    "score": {
+      "total": 99,
+      "rawTotal": 99,
+      "label": "Excellent deal candidate",
+      "dealGrade": "good",
+      "dealLabel": "Good deal",
+      "dealRatio": 0.41,
+      "valueScore": 100,
+      "useFitScore": 81,
+      "sizeFitScore": 58,
+      "repairScore": 95,
+      "riskScore": 90,
+      "effectiveCostLow": 350,
+      "effectiveCostHigh": 350,
+      "effectiveCostMid": 350,
+      "marketValueForScoring": 857,
+      "estimatedSavingsLow": 90,
+      "estimatedSavingsMid": 507,
+      "estimatedSavingsHigh": 1026,
+      "scoreCaps": [],
+      "reasons": [
+        "Good deal signal: repair-adjusted midpoint $350 is below confidence-adjusted market value $857.",
+        "Repair-adjusted midpoint $350 is meaningfully below confidence-adjusted market value $857.",
+        "Strong fit for your commute/road/tri/trainer use case.",
+        "Positive signals: road drivetrain keywords."
+      ],
+      "cautions": [
+        "Fit uncertainty: No size listed."
+      ],
+      "questionsForSeller": [
+        "What is the exact frame size, and how tall was the rider?",
+        "Is the bike currently rideable and safe to test ride?",
+        "Any crashes, frame cracks, dents, or carbon damage?",
+        "When were the chain, tires, brake pads, and cables last replaced?",
+        "Do the gears shift through every gear and do both brakes work well?",
+        "Can you share the serial number or proof of ownership before meeting?",
+        "What axle type does it use, and is it compatible with a wheel-on or direct-drive trainer?",
+        "Would clip-on aero bars fit safely on the handlebar, and is the fit comfortable in an aero position?"
+      ],
+      "buyerBucket": {
+        "id": "credible_value",
+        "label": "Credible value",
+        "rank": 3,
+        "reason": "Looks under market, but verify missing size/detail before acting."
+      },
+      "buyerPriority": 412
+    },
+    "curation": {
+      "status": "keep",
+      "decidedAt": "2026-05-30T17:09:34.653Z",
+      "carriedForward": true
+    }
+  },
+  {
+    "listing": {
+      "url": "https://www.facebook.com/marketplace/item/944692148533219/",
+      "source": "facebook",
+      "title": "EXCELLENT CONDITION - NORCO INDIE 2 - City hybrid Trail Bike bicycle . Ride today",
+      "price": 430,
+      "location": "Federal Way, WA",
+      "listedAgeText": "Listed in Federal Way, WA",
+      "imageUrl": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/710849102_2079237782635047_4201562014536026320_n.jpg?stp=c89.0.540.540a_dst-jpg_p180x540_tt6&_nc_cat=107&ccb=1-7&_nc_sid=92e707&_nc_ohc=uPxU-ii6sWwQ7kNvwGLYBOd&_nc_oc=AdocX5v67uXy-lks24-rmII8lBr5Yc2hljLSqpRw0zBocAzm77SeF2JzfQMPCp8Cz-I&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=iVco1loU6ukpdecBlp7P_A&_nc_ss=7b2a8&oh=00_Af840QSPvn332_TZ2jNmt1yir7LMsp_feLzNW8rzfLfEGA&oe=6A24E471",
+      "cardText": "$430 EXCELLENT CONDITION - NORCO INDIE 2 - City hybrid Trail Bike bicycle . Ride today Federal Way, WA",
+      "discoveredAt": "2026-06-02T15:32:20.963Z",
+      "description": "· In stock\nEXCELLENT SHAPE - READY TO RIDE- NORCO INDIE 2 HYBRID CITY/Gravel bicycle. Size Medium .High end Bike with TEKTRO Hydraulic Disc Brakes & SHIMANO Derailers - My teenage Son and I moved to different Hobbies. Serious buyers only. Amazing bike perfect for Anyone . This bike was over $870 new .. selling for $430 Firm come take it for a spin.\nKeywords Santa Cruz trek cannondale road trail gravel downhill specailized marin marlin salsa Rocky canyon niner Kona gt Scott yeti giant canyon cervelo pinarello orbea pivot s-works YT downhill giant trance devinci ibis down hill\nFederal Way, WA · Location is approximate",
+      "coreText": "EXCELLENT CONDITION - NORCO INDIE 2 - City hybrid Trail Bike bicycle . Ride today · In stock EXCELLENT SHAPE - READY TO RIDE- NORCO INDIE 2 HYBRID CITY/Gravel bicycle. Size Medium .High end Bike with TEKTRO Hydraulic Disc Brakes & SHIMANO Derailers - My teenage Son and I moved to different Hobbies. Serious buyers only. Amazing bike perfect for Anyone . This bike was over $870 new .. selling for $430 Firm come take it for a spin. Keywords Santa Cruz trek cannondale road trail gravel downhill specailized marin marlin salsa Rocky canyon niner Kona gt Scott yeti giant canyon cervelo pinarello orbea pivot s-works YT downhill giant trance devinci ibis down hill Federal Way, WA · Location is approximate EXCELLENT CONDITION - NORCO INDIE 2 - City hybrid Trail Bike bicycle . Ride today $430 · In stock Listed in Federal Way, WA Message Details Condition Used – like new EXCELLENT SHAPE - READY TO RIDE- NORCO INDIE 2 HYBRID CITY/Gravel bicycle. Size Medium .High end Bike with TEKTRO Hydraulic Disc Brakes & SHIMANO Derailers - My teenage Son and I moved to different Hobbies. Serious buyers only. Amazing bike perfect for Anyone . This bike was over $870 new .. selling for $430 Firm come take it for a spin. Keywords Santa Cruz trek cannondale road trail gravel downhill specailized marin marlin salsa Rocky canyon niner Kona gt Scott yeti giant canyon cervelo pinarello orbea pivot s-works YT downhill giant trance devinci ibis down hill Federal Way, WA · Location is approximate $430 EXCELLENT CONDITION - NORCO INDIE 2 - City hybrid Trail Bike bicycle . Ride today Federal Way, WA",
+      "rawText": " \n1 unread chats\n1\nMarketplace\nBrowse all\nJobs\nNotifications\nInbox\nMarketplace access\nBuying\nSelling\nCreate new listing\nCreate multiple listings\nLocation\nSeattle, Washington\n \n · Within 20 mi\nCategories\nVehicles\nProperty for rent\nClassifieds\nClothing\nElectronics\nEntertainment\nFamily\nFree stuff\nGarden and outdoors\nHobbies\nHome goods\nHome improvement supplies\nMusical instruments\nOffice supplies\nPet supplies\nProperty for sale\nSporting goods\nToys and games\nBuy-and-sell groups\nEXCELLENT CONDITION - NORCO INDIE 2 - City hybrid Trail Bike bicycle . Ride today\n$430\n \n · In stock\nListed in Federal Way, WA\nMessage\nDetails\nCondition\nUsed – like new\nEXCELLENT SHAPE - READY TO RIDE- NORCO INDIE 2 HYBRID CITY/Gravel bicycle. Size Medium .High end Bike with TEKTRO Hydraulic Disc Brakes & SHIMANO Derailers - My teenage Son and I moved to different Hobbies. Serious buyers only. Amazing bike perfect for Anyone . This bike was over $870 new .. selling for $430 Firm come take it for a spin. \n\nKeywords Santa Cruz trek cannondale road trail gravel downhill specailized marin marlin salsa Rocky canyon niner Kona gt Scott yeti giant canyon cervelo pinarello orbea pivot s-works YT downhill  giant trance devinci ibis down hill\nFederal Way, WA · Location is approximate\nSeller information\nSeller details\nTim Mironyuk\n(60)\nHighly rated on Marketplace\nJoined Facebook in 2019\nSend seller a message\nSend\nToday's picks\nSeattle\n \n · 20 mi\n$200\nRoad Bike women 16 speed 47cm\nIssaquah, WA\nJust listed\n$250\nSpecialized Road Bike\nSeattle, WA\nJust listed\nPending\n \n·\n$12\nShimano SPD pedals\nRenton, WA\n$300\nSTP training time is here! Specialized Dolce women’s bike. Ultralight frame, carbon fiber forks.\nYelm, WA\n$200\nSpecialized road bike\nEverett, WA\n$250\nSpecialized Allez Road Bike\nLake Stevens, WA\nJust listed\n$300\nTrek Alpha 1.5\nPuyallup, WA\nJust listed\n$275\nFuji Ace 650 Kids youth Road bike 27.5\nRedmond, WA\n$250\nSpecialized Allez road bike\nEphrata, WA\n$400\nFelt Triathlon Bike\nSeattle, WA\nJust listed\n$280\nSpecialized Sequoia Comp Road Bike\nEverett, WA\n$190\nBike\nSeattle, WA\nJust listed\n$200\nSpecialized Roubaix Bike\nMill Creek, WA\n$250\nRaleigh EC 70x\nSeattle, WA\n$230\n2010 Cannondale CAAD8\nYakima, WA\n$350\nFuji Roubaix (58CM)\nSeattle, WA\n$250\nScattante w670 road bike\nSeattle, WA\n$325\nWomen’s 2009 Trek 2.1\nSeattle, WA\n$260\nRoad Bike ($260 OBO)\nSeattle, WA\n$280\nFuji Roubaix Road Bike - Size XXS (46cm) | Great Condition!\nFederal Way, WA",
+      "sellerName": "Tim Mironyuk",
+      "detailStatus": "loaded",
+      "detailQuality": "title visible, price visible, 5 detail marker(s)",
+      "detailedAt": "2026-06-02T15:33:01.710Z",
+      "itemClassification": {
+        "include": true,
+        "type": "complete_bike",
+        "confidence": 0.9,
+        "reason": "Contains complete-bike wording or rideable-bike details."
+      }
+    },
+    "analysis": {
+      "category": "gravel",
+      "categoryConfidence": 0.9,
+      "brand": "Trek",
+      "model": "cannondale trail downhill spe",
+      "modelFamily": "cannondale trail downhill",
+      "material": "unknown",
+      "alphaSize": "M",
+      "brakeType": "hydraulic disc",
+      "comparableIdentity": "Trek cannondale trail downhill hydraulic disc gravel",
+      "conditionSignals": [
+        "excellent condition",
+        "good condition"
+      ],
+      "positiveSignals": [],
+      "riskSignals": [],
+      "issues": [],
+      "repairEstimate": {
+        "items": [],
+        "low": 0,
+        "high": 0,
+        "mid": 0,
+        "risk": "none",
+        "notes": [
+          "No explicit repair items detected; still budget for a safety check if maintenance history is unknown."
+        ]
+      },
+      "fitAssessment": {
+        "score": 55,
+        "label": "Alpha size needs verification",
+        "notes": [
+          "Estimated road-bike target: about 56cm, with personal fit variation.",
+          "Detected size M; expected roughly L. Brand sizing varies."
+        ]
+      },
+      "useCaseAssessment": {
+        "commuteScore": 88,
+        "triathlonScore": 70,
+        "trainerScore": 78,
+        "overallScore": 74,
+        "notes": [
+          "Gravel/all-road bikes are excellent commute bikes and can handle beginner tri events with faster tires."
+        ]
+      },
+      "summary": "Trek cannondale trail downhill spe appears to be a gravel listing with no explicit repair issues detected. Use-case score: 74/100.",
+      "itemClassification": {
+        "include": true,
+        "type": "complete_bike",
+        "confidence": 0.9,
+        "reason": "Contains complete-bike wording or rideable-bike details."
+      },
+      "qualityFlags": []
+    },
+    "comparable": {
+      "version": 3,
+      "query": "Trek cannondale trail downhill used bike sold price",
+      "profile": {
+        "identity": "Trek cannondale trail downhill hydraulic disc gravel",
+        "identityKey": "trek|cannondale trail downhill|gravel|unknown|hydraulic disc",
+        "brand": "Trek",
+        "model": "cannondale trail downhill spe",
+        "modelFamily": "cannondale trail downhill",
+        "category": "gravel",
+        "material": "unknown",
+        "brakeType": "hydraulic disc",
+        "itemType": "complete_bike",
+        "tokens": {}
+      },
+      "searchUrls": [
+        "https://duckduckgo.com/?q=Trek%20cannondale%20trail%20downhill%20used%20bike%20sold%20price",
+        "https://www.ebay.com/sch/i.html?_nkw=Trek%20cannondale%20trail%20downhill%20used%20bike%20sold%20price&LH_Sold=1&LH_Complete=1",
+        "https://www.bicyclebluebook.com/value-guide/search/?content=Trek%20cannondale%20trail%20downhill%20used%20bike%20sold%20price",
+        "https://www.pinkbike.com/buysell/list/?q=Trek%20cannondale%20trail%20downhill%20used%20bike%20sold%20price",
+        "https://www.facebook.com/marketplace/search/?query=Trek+cannondale+trail+downhill+used+bike+sold+price&exact=false&radius=15",
+        "https://offerup.com/search?q=Trek%20cannondale%20trail%20downhill%20used%20bike%20sold%20price",
+        "https://www.theproscloset.com/search?q=Trek%20cannondale%20trail%20downhill%20used%20bike%20sold%20price",
+        "https://buycycle.com/en-us/search?query=Trek%20cannondale%20trail%20downhill%20used%20bike%20sold%20price",
+        "https://www.google.com/search?q=Trek%20cannondale%20trail%20downhill%20used%20bike%20sold%20price%20site%3Acraigslist.org%20bicycle",
+        "https://99spokes.com/search?query=Trek%20cannondale%20trail%20downhill%20used%20bike%20sold%20price"
+      ],
+      "observedPrices": [],
+      "estimatedMarketValueLow": 707,
+      "estimatedMarketValueHigh": 1435,
+      "estimatedMarketValueMid": 1071,
+      "confidence": "low",
+      "compSummary": {
+        "candidateCount": 3,
+        "nonHeuristicCount": 0,
+        "exactMatchCount": 0,
+        "strongMatchCount": 0,
+        "soldCount": 0,
+        "totalWeight": 0,
+        "sourceCounts": {
+          "heuristic": 3
+        }
+      },
+      "comparableCandidates": [
+        {
+          "title": "Heuristic midpoint estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 1071,
+          "normalizedPrice": 1071,
+          "matchScore": 56,
+          "weight": 0.36
+        },
+        {
+          "title": "Heuristic low estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 707,
+          "normalizedPrice": 707,
+          "matchScore": 52,
+          "weight": 0.22
+        },
+        {
+          "title": "Heuristic high estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 1435,
+          "normalizedPrice": 1435,
+          "matchScore": 52,
+          "weight": 0.22
+        }
+      ],
+      "sources": [
+        {
+          "label": "Heuristic value model",
+          "url": "local://heuristic-value-model",
+          "snippet": "Heuristic model from category=gravel, brand=Trek, model=cannondale trail downhill, drivetrain=unknown, material=unknown, year=unknown; asking price is not used as a market-value anchor.",
+          "prices": [
+            707,
+            1071,
+            1435
+          ]
+        },
+        {
+          "label": "DuckDuckGo HTML search",
+          "url": "https://duckduckgo.com/html/?q=Trek%20cannondale%20trail%20downhill%20used%20bike%20sold%20price",
+          "snippet": "Fetch blocked or failed: fetch failed"
+        }
+      ],
+      "notes": [
+        "No matching local/manual comps were found; estimate leans heavily on identity-based heuristic and search links.",
+        "0 non-heuristic comparable(s) used after source weighting and outlier checks; confidence is low.",
+        "Active asking comps are discounted toward likely sale value; retailer/certified-used prices are discounted because they include service/warranty margin.",
+        "Heuristic model from category=gravel, brand=Trek, model=cannondale trail downhill, drivetrain=unknown, material=unknown, year=unknown; asking price is not used as a market-value anchor."
+      ],
+      "fetchedAt": "2026-06-02T15:34:03.363Z"
+    },
+    "score": {
+      "total": 82,
+      "rawTotal": 88,
+      "label": "Strong candidate",
+      "dealGrade": "speculative",
+      "dealLabel": "Speculative value",
+      "dealRatio": 0.61,
+      "valueScore": 90,
+      "useFitScore": 74,
+      "sizeFitScore": 55,
+      "repairScore": 95,
+      "riskScore": 90,
+      "effectiveCostLow": 430,
+      "effectiveCostHigh": 430,
+      "effectiveCostMid": 430,
+      "marketValueForScoring": 707,
+      "estimatedSavingsLow": 277,
+      "estimatedSavingsMid": 277,
+      "estimatedSavingsHigh": 1005,
+      "scoreCaps": [
+        {
+          "cap": 82,
+          "reason": "market value is heuristic-only with no matching comps"
+        }
+      ],
+      "reasons": [
+        "Speculative value signal: repair-adjusted midpoint $430 is below conservative heuristic value $707, but needs manual comp verification.",
+        "Repair-adjusted midpoint $430 is meaningfully below confidence-adjusted market value $707."
+      ],
+      "cautions": [
+        "Fit uncertainty: Alpha size needs verification.",
+        "Comparable-value confidence is low; manually inspect included search links.",
+        "Score capped at 82: market value is heuristic-only with no matching comps."
+      ],
+      "questionsForSeller": [
+        "What is the exact frame size, and how tall was the rider?",
+        "Is the bike currently rideable and safe to test ride?",
+        "Any crashes, frame cracks, dents, or carbon damage?",
+        "When were the chain, tires, brake pads, and cables last replaced?",
+        "Do the gears shift through every gear and do both brakes work well?",
+        "Can you share the serial number or proof of ownership before meeting?",
+        "When were the hydraulic disc brakes last bled?",
+        "Would clip-on aero bars fit safely on the handlebar, and is the fit comfortable in an aero position?"
+      ],
+      "buyerBucket": {
+        "id": "verify_first",
+        "label": "Verify first",
+        "rank": 2,
+        "reason": "Potential value, but low-confidence comps or listing details need manual verification."
+      },
+      "buyerPriority": 286
+    },
+    "curation": {
+      "status": "undecided",
+      "carriedForward": false
+    }
+  },
+  {
+    "listing": {
+      "url": "https://www.facebook.com/marketplace/item/1499762631612571/",
+      "source": "facebook",
+      "title": "Ergon GP-5 Ergonomic Bike Grips - Small",
+      "price": 50,
+      "location": "Redmond, WA",
+      "listedAgeText": "Listed in Redmond, WA",
+      "imageUrl": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/711466606_1209445095578460_3833510634212241884_n.jpg?stp=c0.87.526.526a_dst-jpg_p526x395_tt6&_nc_cat=108&ccb=1-7&_nc_sid=92e707&_nc_ohc=PK8QuEqo1ToQ7kNvwExHrDF&_nc_oc=AdpY-LRmc9Vc0ND4li3OHefQKhSlDNCk-AfuHyfnO66pxhZxtPlLurP07pbikPFq9gA&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=xS3jTeIfpp7SBwdRE7ChkA&_nc_ss=7b2a8&oh=00_Af9XeUjA4uO9tEK1ZdDpaC2J-uE4DDYTrhm9RnfFNeci4w&oe=6A24D5B9",
+      "cardText": "$50 Ergon GP-5 Ergonomic Bike Grips - Small Redmond, WA",
+      "discoveredAt": "2026-06-02T15:32:20.970Z",
+      "description": "· In stock\nBrand\nErgon\nOnly tried on my gravel bike, comfortable but don’t suit my needed. Only installed and tried out. Like new. Retail: $89\nRedmond, WA · Location is approximate",
+      "coreText": "Ergon GP-5 Ergonomic Bike Grips - Small · In stock Brand Ergon Only tried on my gravel bike, comfortable but don’t suit my needed. Only installed and tried out. Like new. Retail: $89 Redmond, WA · Location is approximate Ergon GP-5 Ergonomic Bike Grips - Small $50 · In stock Listed in Redmond, WA Public meetup Message Details Condition Used – like new Brand Ergon Only tried on my gravel bike, comfortable but don’t suit my needed. Only installed and tried out. Like new. Retail: $89 Redmond, WA · Location is approximate $50 Ergon GP-5 Ergonomic Bike Grips - Small Redmond, WA",
+      "rawText": " \n1 unread chats\n1\nMarketplace\nBrowse all\nJobs\nNotifications\nInbox\nMarketplace access\nBuying\nSelling\nCreate new listing\nCreate multiple listings\nLocation\nSeattle, Washington\n \n · Within 20 mi\nCategories\nVehicles\nProperty for rent\nClassifieds\nClothing\nElectronics\nEntertainment\nFamily\nFree stuff\nGarden and outdoors\nHobbies\nHome goods\nHome improvement supplies\nMusical instruments\nOffice supplies\nPet supplies\nProperty for sale\nSporting goods\nToys and games\nBuy-and-sell groups\nErgon GP-5 Ergonomic Bike Grips - Small\n$50\n \n · In stock\nListed in Redmond, WA\n﻿Public meetup\nMessage\nDetails\nCondition\nUsed – like new\nBrand\nErgon\nOnly tried on my gravel bike, comfortable but don’t suit my needed. Only installed and tried out. Like new. Retail: $89\nRedmond, WA · Location is approximate\nSeller information\nSeller details\nLifeng Ge\n(93)\nHighly rated on Marketplace\nJoined Facebook in 2007\nSend seller a message\nSend\nToday's picks\nSeattle\n \n · 20 mi\n$200\nRoad Bike women 16 speed 47cm\nIssaquah, WA\nJust listed\n$250\nSpecialized Road Bike\nSeattle, WA\nJust listed\nPending\n \n·\n$12\nShimano SPD pedals\nRenton, WA\n$300\nSTP training time is here! Specialized Dolce women’s bike. Ultralight frame, carbon fiber forks.\nYelm, WA\n$200\nSpecialized road bike\nEverett, WA\n$250\nSpecialized Allez Road Bike\nLake Stevens, WA\nJust listed\n$300\nTrek Alpha 1.5\nPuyallup, WA\nJust listed\n$275\nFuji Ace 650 Kids youth Road bike 27.5\nRedmond, WA\n$250\nSpecialized Allez road bike\nEphrata, WA\n$400\nFelt Triathlon Bike\nSeattle, WA\nJust listed\n$280\nSpecialized Sequoia Comp Road Bike\nEverett, WA\n$190\nBike\nSeattle, WA\nJust listed\n$200\nSpecialized Roubaix Bike\nMill Creek, WA\n$250\nRaleigh EC 70x\nSeattle, WA\n$230\n2010 Cannondale CAAD8\nYakima, WA\n$350\nFuji Roubaix (58CM)\nSeattle, WA\n$250\nScattante w670 road bike\nSeattle, WA\n$325\nWomen’s 2009 Trek 2.1\nSeattle, WA\n$260\nRoad Bike ($260 OBO)\nSeattle, WA\n$280\nFuji Roubaix Road Bike - Size XXS (46cm) | Great Condition!\nFederal Way, WA",
+      "sellerName": "Lifeng Ge",
+      "detailStatus": "loaded",
+      "detailQuality": "title visible, price visible, 6 detail marker(s)",
+      "detailedAt": "2026-06-02T15:33:11.384Z",
+      "itemClassification": {
+        "include": true,
+        "type": "sparse_possible_adult_bike",
+        "confidence": 0.45,
+        "reason": "Sparse listing appears to be an adult bike but needs manual verification."
+      }
+    },
+    "analysis": {
+      "category": "gravel",
+      "categoryConfidence": 0.9,
+      "material": "unknown",
+      "alphaSize": "S",
+      "brakeType": "unknown",
+      "comparableIdentity": "gravel",
+      "conditionSignals": [
+        "excellent condition"
+      ],
+      "positiveSignals": [],
+      "riskSignals": [],
+      "issues": [],
+      "repairEstimate": {
+        "items": [],
+        "low": 0,
+        "high": 0,
+        "mid": 0,
+        "risk": "none",
+        "notes": [
+          "No explicit repair items detected; still budget for a safety check if maintenance history is unknown."
+        ]
+      },
+      "fitAssessment": {
+        "score": 55,
+        "label": "Alpha size needs verification",
+        "notes": [
+          "Estimated road-bike target: about 56cm, with personal fit variation.",
+          "Detected size S; expected roughly L. Brand sizing varies."
+        ]
+      },
+      "useCaseAssessment": {
+        "commuteScore": 88,
+        "triathlonScore": 70,
+        "trainerScore": 78,
+        "overallScore": 74,
+        "notes": [
+          "Gravel/all-road bikes are excellent commute bikes and can handle beginner tri events with faster tires."
+        ]
+      },
+      "summary": "Unidentified bike appears to be a gravel listing with no explicit repair issues detected. Use-case score: 74/100.",
+      "itemClassification": {
+        "include": true,
+        "type": "sparse_possible_adult_bike",
+        "confidence": 0.45,
+        "reason": "Sparse listing appears to be an adult bike but needs manual verification."
+      },
+      "qualityFlags": [
+        {
+          "label": "Sparse listing",
+          "level": "warn"
+        }
+      ]
+    },
+    "comparable": {
+      "version": 3,
+      "query": "gravel used bike value",
+      "profile": {
+        "identity": "gravel",
+        "identityKey": "gravel|unknown|unknown",
+        "category": "gravel",
+        "material": "unknown",
+        "brakeType": "unknown",
+        "itemType": "complete_bike",
+        "tokens": {}
+      },
+      "searchUrls": [
+        "https://duckduckgo.com/?q=gravel%20used%20bike%20value",
+        "https://www.ebay.com/sch/i.html?_nkw=gravel%20used%20bike%20value&LH_Sold=1&LH_Complete=1",
+        "https://www.bicyclebluebook.com/value-guide/search/?content=gravel%20used%20bike%20value",
+        "https://www.pinkbike.com/buysell/list/?q=gravel%20used%20bike%20value",
+        "https://www.facebook.com/marketplace/search/?query=gravel+used+bike+value&exact=false&radius=15",
+        "https://offerup.com/search?q=gravel%20used%20bike%20value",
+        "https://www.theproscloset.com/search?q=gravel%20used%20bike%20value",
+        "https://buycycle.com/en-us/search?query=gravel%20used%20bike%20value",
+        "https://www.google.com/search?q=gravel%20used%20bike%20value%20site%3Acraigslist.org%20bicycle",
+        "https://99spokes.com/search?query=gravel%20used%20bike%20value"
+      ],
+      "observedPrices": [],
+      "estimatedMarketValueLow": 399,
+      "estimatedMarketValueHigh": 978,
+      "estimatedMarketValueMid": 689,
+      "confidence": "low",
+      "compSummary": {
+        "candidateCount": 3,
+        "nonHeuristicCount": 0,
+        "exactMatchCount": 0,
+        "strongMatchCount": 0,
+        "soldCount": 0,
+        "totalWeight": 0,
+        "sourceCounts": {
+          "heuristic": 3
+        }
+      },
+      "comparableCandidates": [
+        {
+          "title": "Heuristic midpoint estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 689,
+          "normalizedPrice": 689,
+          "matchScore": 56,
+          "weight": 0.36
+        },
+        {
+          "title": "Heuristic low estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 399,
+          "normalizedPrice": 399,
+          "matchScore": 52,
+          "weight": 0.22
+        },
+        {
+          "title": "Heuristic high estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 978,
+          "normalizedPrice": 978,
+          "matchScore": 52,
+          "weight": 0.22
+        }
+      ],
+      "sources": [
+        {
+          "label": "Heuristic value model",
+          "url": "local://heuristic-value-model",
+          "snippet": "Heuristic model from category=gravel, brand=unknown, model=unknown, drivetrain=unknown, material=unknown, year=unknown; asking price is not used as a market-value anchor.",
+          "prices": [
+            399,
+            689,
+            978
+          ]
+        },
+        {
+          "label": "DuckDuckGo HTML search",
+          "url": "https://duckduckgo.com/html/?q=gravel%20used%20bike%20value",
+          "snippet": "Fetch blocked or failed: fetch failed"
+        }
+      ],
+      "notes": [
+        "No matching local/manual comps were found; estimate leans heavily on identity-based heuristic and search links.",
+        "0 non-heuristic comparable(s) used after source weighting and outlier checks; confidence is low.",
+        "Active asking comps are discounted toward likely sale value; retailer/certified-used prices are discounted because they include service/warranty margin.",
+        "Heuristic model from category=gravel, brand=unknown, model=unknown, drivetrain=unknown, material=unknown, year=unknown; asking price is not used as a market-value anchor."
+      ],
+      "fetchedAt": "2026-06-01T16:14:13.941Z"
+    },
+    "score": {
+      "total": 70,
+      "rawTotal": 74,
+      "label": "Worth considering",
+      "dealGrade": "speculative",
+      "dealLabel": "Speculative value",
+      "dealRatio": 0.13,
+      "valueScore": 100,
+      "useFitScore": 74,
+      "sizeFitScore": 55,
+      "repairScore": 95,
+      "riskScore": 70,
+      "effectiveCostLow": 50,
+      "effectiveCostHigh": 50,
+      "effectiveCostMid": 50,
+      "marketValueForScoring": 399,
+      "estimatedSavingsLow": 349,
+      "estimatedSavingsMid": 349,
+      "estimatedSavingsHigh": 928,
+      "scoreCaps": [
+        {
+          "cap": 82,
+          "reason": "market value is heuristic-only with no matching comps"
+        },
+        {
+          "cap": 70,
+          "reason": "sparse adult-bike classification needs manual verification"
+        }
+      ],
+      "reasons": [
+        "Speculative value signal: repair-adjusted midpoint $50 is below conservative heuristic value $399, but needs manual comp verification.",
+        "Repair-adjusted midpoint $50 is meaningfully below confidence-adjusted market value $399."
+      ],
+      "cautions": [
+        "Fit uncertainty: Alpha size needs verification.",
+        "Comparable-value confidence is low; manually inspect included search links.",
+        "Sparse listing: title suggests an adult bike, but details are too limited to verify fit, condition, or value.",
+        "Score capped at 70: sparse adult-bike classification needs manual verification."
+      ],
+      "questionsForSeller": [
+        "What is the exact frame size, and how tall was the rider?",
+        "Is the bike currently rideable and safe to test ride?",
+        "Any crashes, frame cracks, dents, or carbon damage?",
+        "When were the chain, tires, brake pads, and cables last replaced?",
+        "Do the gears shift through every gear and do both brakes work well?",
+        "Can you share the serial number or proof of ownership before meeting?",
+        "Would clip-on aero bars fit safely on the handlebar, and is the fit comfortable in an aero position?"
+      ],
+      "buyerBucket": {
+        "id": "verify_first",
+        "label": "Verify first",
+        "rank": 2,
+        "reason": "Potential value, but low-confidence comps or listing details need manual verification."
+      },
+      "buyerPriority": 275
+    },
+    "curation": {
+      "status": "undecided",
+      "carriedForward": false
+    }
+  },
+  {
+    "listing": {
+      "url": "https://www.facebook.com/marketplace/item/1675759956961623/",
+      "source": "facebook",
+      "title": "Seattle, Washington",
+      "price": 80,
+      "location": "$80$80 - Men’s bike - Pine lake - SammamishSammamish, WA",
+      "listedAgeText": "Listed about an hour ago in Sammamish, WA",
+      "imageUrl": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/710625716_1317014059854806_7184273409470800383_n.jpg?stp=c89.0.540.540a_dst-jpg_p180x540_tt6&_nc_cat=101&ccb=1-7&_nc_sid=92e707&_nc_ohc=PhMY71qeZQcQ7kNvwHmZ9Zk&_nc_oc=Adq3nfxPm6_rK8-gHw2o5k7vfwUmgRbbbMFnKN9_S_m1C2NsvrGVbV2SBxHQHO2HU5Y&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=Ur8Qos97dkJPzS6bbV9ClQ&_nc_ss=7b2a8&oh=00_Af9twkJOVxITyWdeHbVf4WxA2URFhHDNqRPGnoOdHrl_yw&oe=6A24D65A",
+      "cardText": "$80$80 - Men’s bike - Pine lake - SammamishSammamish, WA",
+      "discoveredAt": "2026-06-02T15:32:33.423Z",
+      "description": "· Within 20 mi\n$80 - Men’s bike - Pine lake - Sammamish\nType\nCity bike\nBrand\nKent\nWheel size\n29 in.\nI am not using it. It is in good condition.\nSammamish, WA · Location is approximate",
+      "coreText": "Seattle, Washington · Within 20 mi $80 - Men’s bike - Pine lake - Sammamish Type City bike Brand Kent Wheel size 29 in. I am not using it. It is in good condition. Sammamish, WA · Location is approximate Seattle, Washington · Within 20 mi $80 - Men’s bike - Pine lake - Sammamish $80 Listed about an hour ago in Sammamish, WA Public meetup Message Details Condition Used – good Type City bike Brand Kent Wheel size 29 in. I am not using it. It is in good condition. Sammamish, WA · Location is approximate $80$80 - Men’s bike - Pine lake - SammamishSammamish, WA",
+      "rawText": " \n1 unread chats\n1\nMarketplace\nBrowse all\nJobs\nNotifications\nInbox\nMarketplace access\nBuying\nSelling\nCreate new listing\nCreate multiple listings\nLocation\nSeattle, Washington\n \n · Within 20 mi\nCategories\nVehicles\nProperty for rent\nClassifieds\nClothing\nElectronics\nEntertainment\nFamily\nFree stuff\nGarden and outdoors\nHobbies\nHome goods\nHome improvement supplies\nMusical instruments\nOffice supplies\nPet supplies\nProperty for sale\nSporting goods\nToys and games\nBuy-and-sell groups\n$80 - Men’s bike - Pine lake - Sammamish\n$80\nListed about an hour ago in Sammamish, WA\n﻿Public meetup\nMessage\nDetails\nCondition\nUsed – good\nType\nCity bike\nBrand\nKent\nWheel size\n29 in.\nI am not using it. It is in good condition. \nSammamish, WA · Location is approximate\nSeller information\nSeller details\nJagadish Kulkarni\nJoined Facebook in 2008\nSend seller a message\nSend\nToday's picks\nSeattle\n \n · 20 mi\n$200\nRoad Bike women 16 speed 47cm\nIssaquah, WA\nJust listed\n$250\nSpecialized Road Bike\nSeattle, WA\nJust listed\nPending\n \n·\n$12\nShimano SPD pedals\nRenton, WA\n$300\nSTP training time is here! Specialized Dolce women’s bike. Ultralight frame, carbon fiber forks.\nYelm, WA\n$200\nSpecialized road bike\nEverett, WA\n$250\nSpecialized Allez Road Bike\nLake Stevens, WA\nJust listed\n$300\nTrek Alpha 1.5\nPuyallup, WA\nJust listed\n$275\nFuji Ace 650 Kids youth Road bike 27.5\nRedmond, WA\n$250\nSpecialized Allez road bike\nEphrata, WA\n$400\nFelt Triathlon Bike\nSeattle, WA\nJust listed\n$280\nSpecialized Sequoia Comp Road Bike\nEverett, WA\n$190\nBike\nSeattle, WA\nJust listed\n$200\nSpecialized Roubaix Bike\nMill Creek, WA\n$250\nRaleigh EC 70x\nSeattle, WA\n$230\n2010 Cannondale CAAD8\nYakima, WA\n$350\nFuji Roubaix (58CM)\nSeattle, WA\n$250\nScattante w670 road bike\nSeattle, WA\n$325\nWomen’s 2009 Trek 2.1\nSeattle, WA\n$260\nRoad Bike ($260 OBO)\nSeattle, WA\n$280\nFuji Roubaix Road Bike - Size XXS (46cm) | Great Condition!\nFederal Way, WA",
+      "sellerName": "Jagadish Kulkarni",
+      "detailStatus": "loaded",
+      "detailQuality": "title visible, price visible, 6 detail marker(s)",
+      "detailedAt": "2026-06-02T15:33:06.142Z",
+      "itemClassification": {
+        "include": true,
+        "type": "complete_bike",
+        "confidence": 0.9,
+        "reason": "Contains complete-bike wording or rideable-bike details."
+      }
+    },
+    "analysis": {
+      "category": "hybrid",
+      "categoryConfidence": 0.5,
+      "brand": "Kent",
+      "model": "Wheel 29",
+      "modelFamily": "wheel 29",
+      "material": "unknown",
+      "brakeType": "unknown",
+      "comparableIdentity": "Kent wheel 29 hybrid",
+      "conditionSignals": [
+        "good condition"
+      ],
+      "positiveSignals": [],
+      "riskSignals": [
+        "department-store brand; usually lower resale value and lower component quality"
+      ],
+      "issues": [],
+      "repairEstimate": {
+        "items": [],
+        "low": 0,
+        "high": 0,
+        "mid": 0,
+        "risk": "none",
+        "notes": [
+          "No explicit repair items detected; still budget for a safety check if maintenance history is unknown."
+        ]
+      },
+      "fitAssessment": {
+        "score": 58,
+        "label": "No size listed",
+        "notes": [
+          "Estimated road-bike target: about 56cm, with personal fit variation.",
+          "Ask seller for frame size and rider height before visiting."
+        ]
+      },
+      "useCaseAssessment": {
+        "commuteScore": 90,
+        "triathlonScore": 48,
+        "trainerScore": 64,
+        "overallScore": 54,
+        "notes": [
+          "Flat-bar commuter/fitness bikes are practical for work trips but slower for triathlon races."
+        ]
+      },
+      "summary": "Kent Wheel 29 appears to be a hybrid listing with no explicit repair issues detected. Use-case score: 54/100.",
+      "itemClassification": {
+        "include": true,
+        "type": "complete_bike",
+        "confidence": 0.9,
+        "reason": "Contains complete-bike wording or rideable-bike details."
+      },
+      "qualityFlags": [
+        {
+          "label": "Missing size",
+          "level": "warn"
+        },
+        {
+          "label": "Category uncertain",
+          "level": "warn"
+        },
+        {
+          "label": "Seller/listing risk",
+          "level": "bad"
+        }
+      ]
+    },
+    "comparable": {
+      "version": 3,
+      "query": "Kent wheel 29 used bike sold price",
+      "profile": {
+        "identity": "Kent wheel 29 hybrid",
+        "identityKey": "kent|wheel 29|hybrid|unknown|unknown",
+        "brand": "Kent",
+        "model": "Wheel 29",
+        "modelFamily": "wheel 29",
+        "category": "hybrid",
+        "material": "unknown",
+        "brakeType": "unknown",
+        "itemType": "complete_bike",
+        "tokens": {}
+      },
+      "searchUrls": [
+        "https://duckduckgo.com/?q=Kent%20wheel%2029%20used%20bike%20sold%20price",
+        "https://www.ebay.com/sch/i.html?_nkw=Kent%20wheel%2029%20used%20bike%20sold%20price&LH_Sold=1&LH_Complete=1",
+        "https://www.bicyclebluebook.com/value-guide/search/?content=Kent%20wheel%2029%20used%20bike%20sold%20price",
+        "https://www.pinkbike.com/buysell/list/?q=Kent%20wheel%2029%20used%20bike%20sold%20price",
+        "https://www.facebook.com/marketplace/search/?query=Kent+wheel+29+used+bike+sold+price&exact=false&radius=15",
+        "https://offerup.com/search?q=Kent%20wheel%2029%20used%20bike%20sold%20price",
+        "https://www.theproscloset.com/search?q=Kent%20wheel%2029%20used%20bike%20sold%20price",
+        "https://buycycle.com/en-us/search?query=Kent%20wheel%2029%20used%20bike%20sold%20price",
+        "https://www.google.com/search?q=Kent%20wheel%2029%20used%20bike%20sold%20price%20site%3Acraigslist.org%20bicycle",
+        "https://99spokes.com/search?query=Kent%20wheel%2029%20used%20bike%20sold%20price"
+      ],
+      "observedPrices": [],
+      "estimatedMarketValueLow": 88,
+      "estimatedMarketValueHigh": 178,
+      "estimatedMarketValueMid": 133,
+      "confidence": "low",
+      "compSummary": {
+        "candidateCount": 3,
+        "nonHeuristicCount": 0,
+        "exactMatchCount": 0,
+        "strongMatchCount": 0,
+        "soldCount": 0,
+        "totalWeight": 0,
+        "sourceCounts": {
+          "heuristic": 3
+        }
+      },
+      "comparableCandidates": [
+        {
+          "title": "Heuristic midpoint estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 133,
+          "normalizedPrice": 133,
+          "matchScore": 56,
+          "weight": 0.36
+        },
+        {
+          "title": "Heuristic low estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 88,
+          "normalizedPrice": 88,
+          "matchScore": 52,
+          "weight": 0.22
+        },
+        {
+          "title": "Heuristic high estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 178,
+          "normalizedPrice": 178,
+          "matchScore": 52,
+          "weight": 0.22
+        }
+      ],
+      "sources": [
+        {
+          "label": "Heuristic value model",
+          "url": "local://heuristic-value-model",
+          "snippet": "Heuristic model from category=hybrid, brand=Kent, model=wheel 29, drivetrain=unknown, material=unknown, year=unknown; asking price is not used as a market-value anchor.",
+          "prices": [
+            88,
+            133,
+            178
+          ]
+        },
+        {
+          "label": "DuckDuckGo HTML search",
+          "url": "https://duckduckgo.com/html/?q=Kent%20wheel%2029%20used%20bike%20sold%20price",
+          "snippet": "Fetch blocked or failed: fetch failed"
+        }
+      ],
+      "notes": [
+        "No matching local/manual comps were found; estimate leans heavily on identity-based heuristic and search links.",
+        "0 non-heuristic comparable(s) used after source weighting and outlier checks; confidence is low.",
+        "Active asking comps are discounted toward likely sale value; retailer/certified-used prices are discounted because they include service/warranty margin.",
+        "Heuristic model from category=hybrid, brand=Kent, model=wheel 29, drivetrain=unknown, material=unknown, year=unknown; asking price is not used as a market-value anchor."
+      ],
+      "fetchedAt": "2026-06-02T15:34:13.891Z"
+    },
+    "score": {
+      "total": 68,
+      "rawTotal": 68,
+      "label": "Worth considering",
+      "dealGrade": "fair",
+      "dealLabel": "Fair price",
+      "dealRatio": 0.91,
+      "valueScore": 55,
+      "useFitScore": 54,
+      "sizeFitScore": 58,
+      "repairScore": 95,
+      "riskScore": 78,
+      "effectiveCostLow": 80,
+      "effectiveCostHigh": 80,
+      "effectiveCostMid": 80,
+      "marketValueForScoring": 88,
+      "estimatedSavingsLow": 8,
+      "estimatedSavingsMid": 8,
+      "estimatedSavingsHigh": 98,
+      "scoreCaps": [
+        {
+          "cap": 82,
+          "reason": "market value is heuristic-only with no matching comps"
+        },
+        {
+          "cap": 76,
+          "reason": "low comp confidence and missing size"
+        }
+      ],
+      "reasons": [
+        "No standout strengths detected; ranking is mostly conservative."
+      ],
+      "cautions": [
+        "Risk signals: department-store brand; usually lower resale value and lower component quality.",
+        "Fit uncertainty: No size listed.",
+        "Comparable-value confidence is low; manually inspect included search links."
+      ],
+      "questionsForSeller": [
+        "What is the exact frame size, and how tall was the rider?",
+        "Is the bike currently rideable and safe to test ride?",
+        "Any crashes, frame cracks, dents, or carbon damage?",
+        "When were the chain, tires, brake pads, and cables last replaced?",
+        "Do the gears shift through every gear and do both brakes work well?",
+        "Can you share the serial number or proof of ownership before meeting?",
+        "Would clip-on aero bars fit safely on the handlebar, and is the fit comfortable in an aero position?"
+      ],
+      "buyerBucket": {
+        "id": "verify_first",
+        "label": "Verify first",
+        "rank": 2,
+        "reason": "Potential value, but low-confidence comps or listing details need manual verification."
+      },
+      "buyerPriority": 270
+    },
+    "curation": {
+      "status": "undecided",
+      "carriedForward": false
+    }
+  },
+  {
+    "listing": {
+      "url": "https://www.facebook.com/marketplace/item/1649521882926742/",
+      "source": "facebook",
+      "title": "Michael Kors Sherpa Vest Men's Size Small",
+      "price": 60,
+      "location": "Seattle, WA",
+      "listedAgeText": "Listed in Seattle, WA",
+      "imageUrl": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.84726-6/712267297_990547560127339_3607729928666517260_n.jpg?stp=c0.102.526.526a_dst-jpg_p526x395_tt6&_nc_cat=103&ccb=1-7&_nc_sid=92e707&_nc_ohc=3rCbxd4S6w0Q7kNvwHtAWG3&_nc_oc=AdqogMCBRoTsOm6V_7lJuK1Ia19i7V_8ibLiFe7awHmmY6S5ouu4jI1ofLKA2IWYKIw&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=5Xy9Hh2vYPRJNLauOep02w&_nc_ss=7b2a8&oh=00_Af917kL3XuQ4SlF1Zlxo9Z1GVQQRQoK9hgvXNRj49WhI7g&oe=6A24AE6D",
+      "cardText": "$60 Michael Kors Sherpa Vest Men's Size Small Seattle, WA",
+      "discoveredAt": "2026-06-02T15:32:20.990Z",
+      "description": "· In stock\nMichael Kors Sherpa Vest in bone w/dark leather detailing, front zippered closure, 2 zippered hands pockets, men's size small, new. Retails for $228.\nSeattle, WA · Location is approximate",
+      "coreText": "Michael Kors Sherpa Vest Men's Size Small · In stock Michael Kors Sherpa Vest in bone w/dark leather detailing, front zippered closure, 2 zippered hands pockets, men's size small, new. Retails for $228. Seattle, WA · Location is approximate Michael Kors Sherpa Vest Men's Size Small $60 · In stock Listed in Seattle, WA Message Details Condition New Michael Kors Sherpa Vest in bone w/dark leather detailing, front zippered closure, 2 zippered hands pockets, men's size small, new. Retails for $228. Seattle, WA · Location is approximate $60 Michael Kors Sherpa Vest Men's Size Small Seattle, WA",
+      "rawText": " \n1 unread chats\n1\nMarketplace\nBrowse all\nJobs\nNotifications\nInbox\nMarketplace access\nBuying\nSelling\nCreate new listing\nCreate multiple listings\nLocation\nSeattle, Washington\n \n · Within 20 mi\nCategories\nVehicles\nProperty for rent\nClassifieds\nClothing\nElectronics\nEntertainment\nFamily\nFree stuff\nGarden and outdoors\nHobbies\nHome goods\nHome improvement supplies\nMusical instruments\nOffice supplies\nPet supplies\nProperty for sale\nSporting goods\nToys and games\nBuy-and-sell groups\nMichael Kors Sherpa Vest Men's Size Small\n$60\n \n · In stock\nListed in Seattle, WA\nMessage\nDetails\nCondition\nNew\nMichael Kors Sherpa Vest in bone w/dark leather detailing, front zippered closure, 2 zippered hands pockets, men's size small, new. Retails for $228.\nSeattle, WA · Location is approximate\nSeller information\nSeller details\nChristina Rogers\n(25)\nJoined Facebook in 2010\nSend seller a message\nSend\nToday's picks\nSeattle\n \n · 20 mi\n$200\nRoad Bike women 16 speed 47cm\nIssaquah, WA\nJust listed\n$250\nSpecialized Road Bike\nSeattle, WA\nJust listed\nPending\n \n·\n$12\nShimano SPD pedals\nRenton, WA\n$300\nSTP training time is here! Specialized Dolce women’s bike. Ultralight frame, carbon fiber forks.\nYelm, WA\n$200\nSpecialized road bike\nEverett, WA\n$250\nSpecialized Allez Road Bike\nLake Stevens, WA\nJust listed\n$300\nTrek Alpha 1.5\nPuyallup, WA\nJust listed\n$275\nFuji Ace 650 Kids youth Road bike 27.5\nRedmond, WA\n$250\nSpecialized Allez road bike\nEphrata, WA\n$400\nFelt Triathlon Bike\nSeattle, WA\nJust listed\n$280\nSpecialized Sequoia Comp Road Bike\nEverett, WA\n$190\nBike\nSeattle, WA\nJust listed\n$200\nSpecialized Roubaix Bike\nMill Creek, WA\n$250\nRaleigh EC 70x\nSeattle, WA\n$230\n2010 Cannondale CAAD8\nYakima, WA\n$350\nFuji Roubaix (58CM)\nSeattle, WA\n$250\nScattante w670 road bike\nSeattle, WA\n$325\nWomen’s 2009 Trek 2.1\nSeattle, WA\n$260\nRoad Bike ($260 OBO)\nSeattle, WA\n$280\nFuji Roubaix Road Bike - Size XXS (46cm) | Great Condition!\nFederal Way, WA",
+      "sellerName": "Christina Rogers",
+      "detailStatus": "loaded",
+      "detailQuality": "title visible, price visible, 5 detail marker(s)",
+      "detailedAt": "2026-06-02T15:33:16.707Z",
+      "itemClassification": {
+        "include": true,
+        "type": "uncertain_possible_bike",
+        "confidence": 0.52,
+        "reason": "Has frame-size clues but needs manual verification."
+      }
+    },
+    "analysis": {
+      "category": "unknown",
+      "categoryConfidence": 0.1,
+      "material": "unknown",
+      "alphaSize": "S",
+      "brakeType": "unknown",
+      "conditionSignals": [],
+      "positiveSignals": [],
+      "riskSignals": [],
+      "issues": [],
+      "repairEstimate": {
+        "items": [],
+        "low": 0,
+        "high": 0,
+        "mid": 0,
+        "risk": "none",
+        "notes": [
+          "No explicit repair items detected; still budget for a safety check if maintenance history is unknown."
+        ]
+      },
+      "fitAssessment": {
+        "score": 55,
+        "label": "Alpha size needs verification",
+        "notes": [
+          "Estimated road-bike target: about 56cm, with personal fit variation.",
+          "Detected size S; expected roughly L. Brand sizing varies."
+        ]
+      },
+      "useCaseAssessment": {
+        "commuteScore": 45,
+        "triathlonScore": 35,
+        "trainerScore": 45,
+        "overallScore": 39.5,
+        "notes": [
+          "Unknown category; score is conservative until the bike type is verified."
+        ]
+      },
+      "summary": "Unidentified bike appears to be an unknown listing with no explicit repair issues detected. Use-case score: 40/100.",
+      "itemClassification": {
+        "include": true,
+        "type": "uncertain_possible_bike",
+        "confidence": 0.52,
+        "reason": "Has frame-size clues but needs manual verification."
+      },
+      "qualityFlags": [
+        {
+          "label": "Category uncertain",
+          "level": "warn"
+        }
+      ]
+    },
+    "comparable": {
+      "version": 3,
+      "query": "RockShox Bicycle Flavoring used bike value",
+      "profile": {
+        "identityKey": "unknown|unknown|unknown",
+        "category": "unknown",
+        "material": "unknown",
+        "brakeType": "unknown",
+        "itemType": "sparse_possible_adult_bike",
+        "tokens": {}
+      },
+      "searchUrls": [
+        "https://duckduckgo.com/?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.ebay.com/sch/i.html?_nkw=RockShox%20Bicycle%20Flavoring%20used%20bike%20value&LH_Sold=1&LH_Complete=1",
+        "https://www.bicyclebluebook.com/value-guide/search/?content=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.pinkbike.com/buysell/list/?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.facebook.com/marketplace/search/?query=RockShox+Bicycle+Flavoring+used+bike+value&exact=false&radius=25",
+        "https://offerup.com/search?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.theproscloset.com/search?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://buycycle.com/en-us/search?query=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.google.com/search?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value%20site%3Acraigslist.org%20bicycle",
+        "https://99spokes.com/search?query=RockShox%20Bicycle%20Flavoring%20used%20bike%20value"
+      ],
+      "observedPrices": [],
+      "estimatedMarketValueLow": 136,
+      "estimatedMarketValueHigh": 333,
+      "estimatedMarketValueMid": 235,
+      "confidence": "low",
+      "compSummary": {
+        "candidateCount": 3,
+        "nonHeuristicCount": 0,
+        "exactMatchCount": 0,
+        "strongMatchCount": 0,
+        "soldCount": 0,
+        "totalWeight": 0,
+        "sourceCounts": {
+          "heuristic": 3
+        }
+      },
+      "comparableCandidates": [
+        {
+          "title": "Heuristic midpoint estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 235,
+          "normalizedPrice": 235,
+          "matchScore": 56,
+          "weight": 0.36
+        },
+        {
+          "title": "Heuristic low estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 136,
+          "normalizedPrice": 136,
+          "matchScore": 52,
+          "weight": 0.22
+        },
+        {
+          "title": "Heuristic high estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 333,
+          "normalizedPrice": 333,
+          "matchScore": 52,
+          "weight": 0.22
+        }
+      ],
+      "sources": [
+        {
+          "label": "Heuristic value model",
+          "url": "local://heuristic-value-model",
+          "snippet": "Heuristic model from category=unknown, brand=unknown, model=unknown, drivetrain=unknown, material=unknown, year=unknown; asking price is not used as a market-value anchor.",
+          "prices": [
+            136,
+            235,
+            333
+          ]
+        },
+        {
+          "label": "DuckDuckGo result 1",
+          "url": "https://duckduckgo.com/html/?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+          "snippet": "--> DuckDuckGo DuckDuckGo Unfortunately, bots use DuckDuckGo too. Please complete the following challenge to confirm this search was made by a human. Select all squares containing a duck: Submit Images not loading? Please email the following code to: error-lite@duckduckgo.com Code: d4cd0dabcf4caa22ad92fab40844c786 here . //-->",
+          "prices": []
+        }
+      ],
+      "notes": [
+        "No matching local/manual comps were found; estimate leans heavily on identity-based heuristic and search links.",
+        "0 non-heuristic comparable(s) used after source weighting and outlier checks; confidence is low.",
+        "Active asking comps are discounted toward likely sale value; retailer/certified-used prices are discounted because they include service/warranty margin.",
+        "Heuristic model from category=unknown, brand=unknown, model=unknown, drivetrain=unknown, material=unknown, year=unknown; asking price is not used as a market-value anchor."
+      ],
+      "fetchedAt": "2026-05-28T08:09:53.731Z"
+    },
+    "score": {
+      "total": 72,
+      "rawTotal": 77,
+      "label": "Worth considering",
+      "dealGrade": "speculative",
+      "dealLabel": "Speculative value",
+      "dealRatio": 0.44,
+      "valueScore": 100,
+      "useFitScore": 40,
+      "sizeFitScore": 55,
+      "repairScore": 95,
+      "riskScore": 82,
+      "effectiveCostLow": 60,
+      "effectiveCostHigh": 60,
+      "effectiveCostMid": 60,
+      "marketValueForScoring": 136,
+      "estimatedSavingsLow": 76,
+      "estimatedSavingsMid": 76,
+      "estimatedSavingsHigh": 273,
+      "scoreCaps": [
+        {
+          "cap": 82,
+          "reason": "market value is heuristic-only with no matching comps"
+        },
+        {
+          "cap": 72,
+          "reason": "bike category is uncertain"
+        }
+      ],
+      "reasons": [
+        "Speculative value signal: repair-adjusted midpoint $60 is below conservative heuristic value $136, but needs manual comp verification.",
+        "Repair-adjusted midpoint $60 is meaningfully below confidence-adjusted market value $136."
+      ],
+      "cautions": [
+        "Fit uncertainty: Alpha size needs verification.",
+        "Comparable-value confidence is low; manually inspect included search links.",
+        "Score capped at 72: bike category is uncertain."
+      ],
+      "questionsForSeller": [
+        "What is the exact frame size, and how tall was the rider?",
+        "Is the bike currently rideable and safe to test ride?",
+        "Any crashes, frame cracks, dents, or carbon damage?",
+        "When were the chain, tires, brake pads, and cables last replaced?",
+        "Do the gears shift through every gear and do both brakes work well?",
+        "Can you share the serial number or proof of ownership before meeting?",
+        "Would clip-on aero bars fit safely on the handlebar, and is the fit comfortable in an aero position?"
+      ],
+      "buyerBucket": {
+        "id": "likely_pass",
+        "label": "Likely pass",
+        "rank": 0,
+        "reason": "Poor value, repair risk, or use-case mismatch."
+      },
+      "buyerPriority": 76
+    },
+    "curation": {
+      "status": "undecided",
+      "carriedForward": false
+    }
+  },
+  {
+    "listing": {
+      "url": "https://www.facebook.com/marketplace/item/1509673243843300/",
+      "source": "facebook",
+      "title": "Trek 950 mountain bike size medium",
+      "price": 140,
+      "location": "$140Trek 950 mountain bike size mediumLynnwood, WA",
+      "listedAgeText": "Listed 13 hours ago in Lynnwood, WA",
+      "imageUrl": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/711348932_1670492147530901_6849037506001406819_n.jpg?stp=c0.87.526.526a_dst-jpg_p526x395_tt6&_nc_cat=111&ccb=1-7&_nc_sid=92e707&_nc_ohc=Sdu8mnUx7FoQ7kNvwHHldPh&_nc_oc=AdojmdqNM2ZV0-K0W_x3Lx50fAwQfwtlmlzSmG1zqo_jskNNEbP44eDfMTG4osvDOUs&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=Ur8Qos97dkJPzS6bbV9ClQ&_nc_ss=7b2a8&oh=00_Af_aqm4gIRKBFBdQbC-usNXcKt-z40rgTcF3ZeHtmzbkbw&oe=6A24AFFD",
+      "cardText": "$140Trek 950 mountain bike size mediumLynnwood, WA",
+      "discoveredAt": "2026-06-02T15:32:33.432Z",
+      "description": "Brand\nTrek\nWorks great but might need shifter tune up.\nLynnwood, WA · Location is approximate",
+      "coreText": "Trek 950 mountain bike size medium Brand Trek Works great but might need shifter tune up. Lynnwood, WA · Location is approximate Trek 950 mountain bike size medium $140 Listed 13 hours ago in Lynnwood, WA Message Details Condition Used – good Brand Trek Works great but might need shifter tune up. Lynnwood, WA · Location is approximate $140Trek 950 mountain bike size mediumLynnwood, WA",
+      "rawText": " \n1 unread chats\n1\nMarketplace\nBrowse all\nJobs\nNotifications\nInbox\nMarketplace access\nBuying\nSelling\nCreate new listing\nCreate multiple listings\nLocation\nSeattle, Washington\n \n · Within 20 mi\nCategories\nVehicles\nProperty for rent\nClassifieds\nClothing\nElectronics\nEntertainment\nFamily\nFree stuff\nGarden and outdoors\nHobbies\nHome goods\nHome improvement supplies\nMusical instruments\nOffice supplies\nPet supplies\nProperty for sale\nSporting goods\nToys and games\nBuy-and-sell groups\nTrek 950 mountain bike size medium\n$140\nListed 13 hours ago in Lynnwood, WA\nMessage\nDetails\nCondition\nUsed – good\nBrand\nTrek\nWorks great but might need shifter tune up.\nLynnwood, WA · Location is approximate\nSeller information\nSeller details\nRoman Naz\n(7)\nHighly rated on Marketplace\nJoined Facebook in 2024\nSend seller a message\nSend\nToday's picks\nSeattle\n \n · 20 mi\n$250\nScattante w670 road bike\nSeattle, WA\n$40\nShimano Clipless Pedals\nKent, WA\nFREE\nKinetic Indoor Bike Trainer\nSeattle, WA\nJust listed\n$250\nSpecialized Road Bike\nSeattle, WA\n$150\nShimano Dura Ace 7970 Di2 10 Spd Shifter Set\nDelivered to you\n$99\nTriathlon Ironman Aerodynamic Water Bottle Storage\nDelivered to you\n$50\nShimano RC3 road bike shoes size 43\nDelivered to you\nJust listed\n$350\nTrek madone 3.1\nShoreline, WA\n$150\nShimano 105 5700 10-Speed Groupset - Low Mileage\nIssaquah, WA\n$350\nWomen's Scattante 570W (48cm) Road Bike\nSeattle, WA\n$100\nSize XS Jazz costume\nDelivered to you\n$80\nSpecialized Sirrus Aluminum Frame with Carbon Fork 56 cm\nBellevue, WA\n$75\nBike\nSeattle, WA\n$175\nBianchi Campione Road Bike\nKirkland, WA\n$15\nBike pedals with toe cages and straps\nLynnwood, WA\n$250\nRaleigh EC 70x\nSeattle, WA\n$43\nShimano RC1 Road Cycling Shoes Size 43 (US Men’s 8.8) – Like New\nDelivered to you\n$210\nSteel Trek Roadbike\nSeattle, WA\n$130\nSpecialized S-Works Carbon rail 143mm Saddle, Toupe\nSeattle, WA\n$250\nNishiki Prestige Bike (63”)\nSeattle, WA",
+      "sellerName": "Roman Naz",
+      "detailStatus": "loaded",
+      "detailQuality": "title visible, price visible, 6 detail marker(s)",
+      "detailedAt": "2026-06-02T15:32:35.841Z",
+      "itemClassification": {
+        "include": true,
+        "type": "complete_bike",
+        "confidence": 0.9,
+        "reason": "Contains complete-bike wording or rideable-bike details."
+      }
+    },
+    "analysis": {
+      "category": "mountain",
+      "categoryConfidence": 0.88,
+      "brand": "Trek",
+      "model": "950 medium Brand Trek",
+      "modelFamily": "950 medium brand",
+      "material": "unknown",
+      "alphaSize": "M",
+      "brakeType": "unknown",
+      "comparableIdentity": "Trek 950 medium brand mountain",
+      "conditionSignals": [],
+      "positiveSignals": [],
+      "riskSignals": [],
+      "issues": [],
+      "repairEstimate": {
+        "items": [],
+        "low": 0,
+        "high": 0,
+        "mid": 0,
+        "risk": "none",
+        "notes": [
+          "No explicit repair items detected; still budget for a safety check if maintenance history is unknown."
+        ]
+      },
+      "fitAssessment": {
+        "score": 55,
+        "label": "Alpha size needs verification",
+        "notes": [
+          "Estimated road-bike target: about 56cm, with personal fit variation.",
+          "Detected size M; expected roughly L. Brand sizing varies."
+        ]
+      },
+      "useCaseAssessment": {
+        "commuteScore": 48,
+        "triathlonScore": 25,
+        "trainerScore": 45,
+        "overallScore": 32,
+        "notes": [
+          "Mountain bikes are usually inefficient for commuting/triathlon unless converted with slick tires."
+        ]
+      },
+      "summary": "Trek 950 medium Brand Trek appears to be a mountain listing with no explicit repair issues detected. Use-case score: 32/100.",
+      "itemClassification": {
+        "include": true,
+        "type": "complete_bike",
+        "confidence": 0.9,
+        "reason": "Contains complete-bike wording or rideable-bike details."
+      },
+      "qualityFlags": [
+        {
+          "label": "Use-case mismatch",
+          "level": "bad"
+        }
+      ]
+    },
+    "comparable": {
+      "version": 3,
+      "query": "Trek 950 medium brand used bike sold price",
+      "profile": {
+        "identity": "Trek 950 medium brand mountain",
+        "identityKey": "trek|950 medium brand|mountain|unknown|unknown",
+        "brand": "Trek",
+        "model": "950 medium Brand Trek",
+        "modelFamily": "950 medium brand",
+        "category": "mountain",
+        "material": "unknown",
+        "brakeType": "unknown",
+        "itemType": "complete_bike",
+        "tokens": {}
+      },
+      "searchUrls": [
+        "https://duckduckgo.com/?q=Trek%20950%20medium%20brand%20used%20bike%20sold%20price",
+        "https://www.ebay.com/sch/i.html?_nkw=Trek%20950%20medium%20brand%20used%20bike%20sold%20price&LH_Sold=1&LH_Complete=1",
+        "https://www.bicyclebluebook.com/value-guide/search/?content=Trek%20950%20medium%20brand%20used%20bike%20sold%20price",
+        "https://www.pinkbike.com/buysell/list/?q=Trek%20950%20medium%20brand%20used%20bike%20sold%20price",
+        "https://www.facebook.com/marketplace/search/?query=Trek+950+medium+brand+used+bike+sold+price&exact=false&radius=15",
+        "https://offerup.com/search?q=Trek%20950%20medium%20brand%20used%20bike%20sold%20price",
+        "https://www.theproscloset.com/search?q=Trek%20950%20medium%20brand%20used%20bike%20sold%20price",
+        "https://buycycle.com/en-us/search?query=Trek%20950%20medium%20brand%20used%20bike%20sold%20price",
+        "https://www.google.com/search?q=Trek%20950%20medium%20brand%20used%20bike%20sold%20price%20site%3Acraigslist.org%20bicycle",
+        "https://99spokes.com/search?query=Trek%20950%20medium%20brand%20used%20bike%20sold%20price"
+      ],
+      "observedPrices": [],
+      "estimatedMarketValueLow": 379,
+      "estimatedMarketValueHigh": 769,
+      "estimatedMarketValueMid": 574,
+      "confidence": "low",
+      "compSummary": {
+        "candidateCount": 3,
+        "nonHeuristicCount": 0,
+        "exactMatchCount": 0,
+        "strongMatchCount": 0,
+        "soldCount": 0,
+        "totalWeight": 0,
+        "sourceCounts": {
+          "heuristic": 3
+        }
+      },
+      "comparableCandidates": [
+        {
+          "title": "Heuristic midpoint estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 574,
+          "normalizedPrice": 574,
+          "matchScore": 56,
+          "weight": 0.36
+        },
+        {
+          "title": "Heuristic low estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 379,
+          "normalizedPrice": 379,
+          "matchScore": 52,
+          "weight": 0.22
+        },
+        {
+          "title": "Heuristic high estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 769,
+          "normalizedPrice": 769,
+          "matchScore": 52,
+          "weight": 0.22
+        }
+      ],
+      "sources": [
+        {
+          "label": "Heuristic value model",
+          "url": "local://heuristic-value-model",
+          "snippet": "Heuristic model from category=mountain, brand=Trek, model=950 medium brand, drivetrain=unknown, material=unknown, year=unknown; asking price is not used as a market-value anchor.",
+          "prices": [
+            379,
+            574,
+            769
+          ]
+        },
+        {
+          "label": "DuckDuckGo HTML search",
+          "url": "https://duckduckgo.com/html/?q=Trek%20950%20medium%20brand%20used%20bike%20sold%20price",
+          "snippet": "Fetch blocked or failed: fetch failed"
+        }
+      ],
+      "notes": [
+        "No matching local/manual comps were found; estimate leans heavily on identity-based heuristic and search links.",
+        "0 non-heuristic comparable(s) used after source weighting and outlier checks; confidence is low.",
+        "Active asking comps are discounted toward likely sale value; retailer/certified-used prices are discounted because they include service/warranty margin.",
+        "Heuristic model from category=mountain, brand=Trek, model=950 medium brand, drivetrain=unknown, material=unknown, year=unknown; asking price is not used as a market-value anchor."
+      ],
+      "fetchedAt": "2026-06-02T15:33:52.813Z"
+    },
+    "score": {
+      "total": 67,
+      "rawTotal": 67,
+      "label": "Worth considering",
+      "dealGrade": "speculative",
+      "dealLabel": "Speculative value",
+      "dealRatio": 0.37,
+      "valueScore": 100,
+      "useFitScore": 32,
+      "sizeFitScore": 55,
+      "repairScore": 95,
+      "riskScore": 90,
+      "effectiveCostLow": 140,
+      "effectiveCostHigh": 140,
+      "effectiveCostMid": 140,
+      "marketValueForScoring": 379,
+      "estimatedSavingsLow": 239,
+      "estimatedSavingsMid": 239,
+      "estimatedSavingsHigh": 629,
+      "scoreCaps": [
+        {
+          "cap": 82,
+          "reason": "market value is heuristic-only with no matching comps"
+        },
+        {
+          "cap": 70,
+          "reason": "use-case mismatch for road/commute/tri/trainer goals"
+        }
+      ],
+      "reasons": [
+        "Speculative value signal: repair-adjusted midpoint $140 is below conservative heuristic value $379, but needs manual comp verification.",
+        "Repair-adjusted midpoint $140 is meaningfully below confidence-adjusted market value $379."
+      ],
+      "cautions": [
+        "Fit uncertainty: Alpha size needs verification.",
+        "Comparable-value confidence is low; manually inspect included search links.",
+        "Use-case mismatch: mountain is usually less ideal for your road/commute/tri/trainer goals."
+      ],
+      "questionsForSeller": [
+        "What is the exact frame size, and how tall was the rider?",
+        "Is the bike currently rideable and safe to test ride?",
+        "Any crashes, frame cracks, dents, or carbon damage?",
+        "When were the chain, tires, brake pads, and cables last replaced?",
+        "Do the gears shift through every gear and do both brakes work well?",
+        "Can you share the serial number or proof of ownership before meeting?",
+        "Would clip-on aero bars fit safely on the handlebar, and is the fit comfortable in an aero position?"
+      ],
+      "buyerBucket": {
+        "id": "likely_pass",
+        "label": "Likely pass",
+        "rank": 0,
+        "reason": "Poor value, repair risk, or use-case mismatch."
+      },
+      "buyerPriority": 72
+    },
+    "curation": {
+      "status": "undecided",
+      "carriedForward": false
+    }
+  },
+  {
+    "listing": {
+      "url": "https://www.facebook.com/marketplace/item/1474715943848781/",
+      "source": "facebook",
+      "title": "Micargi USA M50 Mountain Bike - 26\" Wheels - 18-Speed - Good Condition",
+      "price": 50,
+      "location": "Kirkland, WA",
+      "listedAgeText": "Listed a day ago in Kirkland, WA",
+      "imageUrl": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/713465615_861709553660788_5712922472054193479_n.jpg?stp=c89.0.540.540a_dst-jpg_p180x540_tt6&_nc_cat=111&ccb=1-7&_nc_sid=92e707&_nc_ohc=vFQ23bzIdKIQ7kNvwH9MchX&_nc_oc=Adr5VNCYYBir9nseR57yf6M1XnfC_dYa4Wj-QDK8FN49JVWiL4pE6z1Rg_EQHCnOvHY&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=iVco1loU6ukpdecBlp7P_A&_nc_ss=7b2a8&oh=00_Af9j8txGCrjH95wz5z4lrt5wrczTpPjuvFc_FWkeFOkWjw&oe=6A24D3D4",
+      "cardText": "$50 $70 Micargi USA M50 Mountain Bike - 26\" Wheels - 18-Speed - Good Condition Kirkland, WA",
+      "discoveredAt": "2026-06-02T15:32:10.601Z",
+      "description": "Type\nMountain bike\nBrand\nMicargi\nWheel size\n26 in.\nMaterial\nSteel\nSelling a Micargi M50 mountain bike in good condition. This is a solid, entry-level bike.\nIt has been garage kept.\nI bought another bike, so selling this.\nKey Specs\nFrame: 18.5\" Hi-Ten Steel (Durable and sturdy)\nGears: 18-Speed drivetrain with easy-to-use grip shifters . Gear markings are not visible now.\nWheels: 26-inch wheels\nI haven’t used this much. I have replaced front inner tube. Tire holds air.\nI haven’t used this much, I can see some cosmetic wear and tear.\nIt has side stand, needs tightening to use.\nKirkland, WA · Location is approximate",
+      "coreText": "Micargi USA M50 Mountain Bike - 26\" Wheels - 18-Speed - Good Condition Type Mountain bike Brand Micargi Wheel size 26 in. Material Steel Selling a Micargi M50 mountain bike in good condition. This is a solid, entry-level bike. It has been garage kept. I bought another bike, so selling this. Key Specs Frame: 18.5\" Hi-Ten Steel (Durable and sturdy) Gears: 18-Speed drivetrain with easy-to-use grip shifters . Gear markings are not visible now. Wheels: 26-inch wheels I haven’t used this much. I have replaced front inner tube. Tire holds air. I haven’t used this much, I can see some cosmetic wear and tear. It has side stand, needs tightening to use. Kirkland, WA · Location is approximate Micargi USA M50 Mountain Bike - 26\" Wheels - 18-Speed - Good Condition $50$70 Listed a day ago in Kirkland, WA Door pick-up Message Details Condition Used – good Type Mountain bike Brand Micargi Wheel size 26 in. Material Steel Selling a Micargi M50 mountain bike in good condition. This is a solid, entry-level bike. It has been garage kept. I bought another bike, so selling this. Key Specs Frame: 18.5\" Hi-Ten Steel (Durable and sturdy) Gears: 18-Speed drivetrain with easy-to-use grip shifters . Gear markings are not visible now. Wheels: 26-inch wheels I haven’t used this much. I have replaced front inner tube. Tire holds air. I haven’t used this much, I can see some cosmetic wear and tear. It has side stand, needs tightening to use. Kirkland, WA · Location is approximate $50 $70 Micargi USA M50 Mountain Bike - 26\" Wheels - 18-Speed - Good Condition Kirkland, WA",
+      "rawText": " \n1 unread chats\n1\nMarketplace\nBrowse all\nJobs\nNotifications\nInbox\nMarketplace access\nBuying\nSelling\nCreate new listing\nCreate multiple listings\nLocation\nSeattle, Washington\n \n · Within 20 mi\nCategories\nVehicles\nProperty for rent\nClassifieds\nClothing\nElectronics\nEntertainment\nFamily\nFree stuff\nGarden and outdoors\nHobbies\nHome goods\nHome improvement supplies\nMusical instruments\nOffice supplies\nPet supplies\nProperty for sale\nSporting goods\nToys and games\nBuy-and-sell groups\nMicargi USA M50 Mountain Bike - 26\" Wheels - 18-Speed - Good Condition\n$50$70\nListed a day ago in Kirkland, WA\n﻿Door pick-up\nMessage\nDetails\nCondition\nUsed – good\nType\nMountain bike\nBrand\nMicargi\nWheel size\n26 in.\nMaterial\nSteel\nSelling a Micargi M50 mountain bike in good condition. This is a solid, entry-level bike. \nIt has been garage kept. \n\nI bought another bike, so selling this.\n\nKey Specs\n\nFrame: 18.5\" Hi-Ten Steel (Durable and sturdy)\n\nGears: 18-Speed drivetrain with easy-to-use grip shifters . Gear markings are not visible now.\n\nWheels: 26-inch wheels\n\nI haven’t used this much. I have replaced front inner tube. Tire holds air.\n\nI haven’t used this much, I can see some cosmetic wear and tear.\n\nIt has side stand, needs tightening to use.\nKirkland, WA · Location is approximate\nSeller information\nSeller details\nJijo George\n(0)\nJoined Facebook in 2025\nSend seller a message\nSend\nToday's picks\nSeattle\n \n · 20 mi\n$200\nRoad Bike women 16 speed 47cm\nIssaquah, WA\nJust listed\n$250\nSpecialized Road Bike\nSeattle, WA\nJust listed\nPending\n \n·\n$12\nShimano SPD pedals\nRenton, WA\n$300\nSTP training time is here! Specialized Dolce women’s bike. Ultralight frame, carbon fiber forks.\nYelm, WA\n$200\nSpecialized road bike\nEverett, WA\n$250\nSpecialized Allez Road Bike\nLake Stevens, WA\nJust listed\n$300\nTrek Alpha 1.5\nPuyallup, WA\nJust listed\n$275\nFuji Ace 650 Kids youth Road bike 27.5\nRedmond, WA\n$250\nSpecialized Allez road bike\nEphrata, WA\n$400\nFelt Triathlon Bike\nSeattle, WA\nJust listed\n$280\nSpecialized Sequoia Comp Road Bike\nEverett, WA\n$190\nBike\nSeattle, WA\nJust listed\n$200\nSpecialized Roubaix Bike\nMill Creek, WA\n$250\nRaleigh EC 70x\nSeattle, WA\n$230\n2010 Cannondale CAAD8\nYakima, WA\n$350\nFuji Roubaix (58CM)\nSeattle, WA\n$250\nScattante w670 road bike\nSeattle, WA\n$325\nWomen’s 2009 Trek 2.1\nSeattle, WA\n$260\nRoad Bike ($260 OBO)\nSeattle, WA\n$280\nFuji Roubaix Road Bike - Size XXS (46cm) | Great Condition!\nFederal Way, WA",
+      "sellerName": "Jijo George",
+      "detailStatus": "loaded",
+      "detailQuality": "title visible, price visible, 6 detail marker(s)",
+      "detailedAt": "2026-06-02T15:32:59.489Z",
+      "itemClassification": {
+        "include": true,
+        "type": "complete_bike",
+        "confidence": 0.9,
+        "reason": "Contains complete-bike wording or rideable-bike details."
+      }
+    },
+    "analysis": {
+      "category": "mountain",
+      "categoryConfidence": 0.88,
+      "material": "steel",
+      "brakeType": "unknown",
+      "comparableIdentity": "steel mountain",
+      "conditionSignals": [
+        "good condition"
+      ],
+      "positiveSignals": [],
+      "riskSignals": [],
+      "issues": [],
+      "repairEstimate": {
+        "items": [],
+        "low": 0,
+        "high": 0,
+        "mid": 0,
+        "risk": "none",
+        "notes": [
+          "No explicit repair items detected; still budget for a safety check if maintenance history is unknown."
+        ]
+      },
+      "fitAssessment": {
+        "score": 58,
+        "label": "No size listed",
+        "notes": [
+          "Estimated road-bike target: about 56cm, with personal fit variation.",
+          "Ask seller for frame size and rider height before visiting."
+        ]
+      },
+      "useCaseAssessment": {
+        "commuteScore": 48,
+        "triathlonScore": 25,
+        "trainerScore": 45,
+        "overallScore": 32,
+        "notes": [
+          "Mountain bikes are usually inefficient for commuting/triathlon unless converted with slick tires."
+        ]
+      },
+      "summary": "Unidentified bike appears to be a mountain listing with no explicit repair issues detected. Use-case score: 32/100.",
+      "itemClassification": {
+        "include": true,
+        "type": "complete_bike",
+        "confidence": 0.9,
+        "reason": "Contains complete-bike wording or rideable-bike details."
+      },
+      "qualityFlags": [
+        {
+          "label": "Missing size",
+          "level": "warn"
+        },
+        {
+          "label": "Use-case mismatch",
+          "level": "bad"
+        }
+      ]
+    },
+    "comparable": {
+      "version": 3,
+      "query": "mountain used bike value",
+      "profile": {
+        "identity": "steel mountain",
+        "identityKey": "mountain|steel|unknown",
+        "category": "mountain",
+        "material": "steel",
+        "brakeType": "unknown",
+        "itemType": "complete_bike",
+        "tokens": {}
+      },
+      "searchUrls": [
+        "https://duckduckgo.com/?q=mountain%20used%20bike%20value",
+        "https://www.ebay.com/sch/i.html?_nkw=mountain%20used%20bike%20value&LH_Sold=1&LH_Complete=1",
+        "https://www.bicyclebluebook.com/value-guide/search/?content=mountain%20used%20bike%20value",
+        "https://www.pinkbike.com/buysell/list/?q=mountain%20used%20bike%20value",
+        "https://www.facebook.com/marketplace/search/?query=mountain+used+bike+value&exact=false&radius=15",
+        "https://offerup.com/search?q=mountain%20used%20bike%20value",
+        "https://www.theproscloset.com/search?q=mountain%20used%20bike%20value",
+        "https://buycycle.com/en-us/search?query=mountain%20used%20bike%20value",
+        "https://www.google.com/search?q=mountain%20used%20bike%20value%20site%3Acraigslist.org%20bicycle",
+        "https://99spokes.com/search?query=mountain%20used%20bike%20value"
+      ],
+      "observedPrices": [],
+      "estimatedMarketValueLow": 292,
+      "estimatedMarketValueHigh": 715,
+      "estimatedMarketValueMid": 503,
+      "confidence": "low",
+      "compSummary": {
+        "candidateCount": 3,
+        "nonHeuristicCount": 0,
+        "exactMatchCount": 0,
+        "strongMatchCount": 0,
+        "soldCount": 0,
+        "totalWeight": 0,
+        "sourceCounts": {
+          "heuristic": 3
+        }
+      },
+      "comparableCandidates": [
+        {
+          "title": "Heuristic midpoint estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 503,
+          "normalizedPrice": 503,
+          "matchScore": 56,
+          "weight": 0.36
+        },
+        {
+          "title": "Heuristic low estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 292,
+          "normalizedPrice": 292,
+          "matchScore": 52,
+          "weight": 0.22
+        },
+        {
+          "title": "Heuristic high estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 715,
+          "normalizedPrice": 715,
+          "matchScore": 52,
+          "weight": 0.22
+        }
+      ],
+      "sources": [
+        {
+          "label": "Heuristic value model",
+          "url": "local://heuristic-value-model",
+          "snippet": "Heuristic model from category=mountain, brand=unknown, model=unknown, drivetrain=unknown, material=steel, year=unknown; asking price is not used as a market-value anchor.",
+          "prices": [
+            292,
+            503,
+            715
+          ]
+        },
+        {
+          "label": "DuckDuckGo HTML search",
+          "url": "https://duckduckgo.com/html/?q=mountain%20used%20bike%20value",
+          "snippet": "Fetch blocked or failed: fetch failed"
+        }
+      ],
+      "notes": [
+        "No matching local/manual comps were found; estimate leans heavily on identity-based heuristic and search links.",
+        "0 non-heuristic comparable(s) used after source weighting and outlier checks; confidence is low.",
+        "Active asking comps are discounted toward likely sale value; retailer/certified-used prices are discounted because they include service/warranty margin.",
+        "Heuristic model from category=mountain, brand=unknown, model=unknown, drivetrain=unknown, material=steel, year=unknown; asking price is not used as a market-value anchor."
+      ],
+      "fetchedAt": "2026-05-30T17:07:33.592Z"
+    },
+    "score": {
+      "total": 66,
+      "rawTotal": 66,
+      "label": "Worth considering",
+      "dealGrade": "speculative",
+      "dealLabel": "Speculative value",
+      "dealRatio": 0.17,
+      "valueScore": 100,
+      "useFitScore": 32,
+      "sizeFitScore": 58,
+      "repairScore": 95,
+      "riskScore": 82,
+      "effectiveCostLow": 50,
+      "effectiveCostHigh": 50,
+      "effectiveCostMid": 50,
+      "marketValueForScoring": 292,
+      "estimatedSavingsLow": 242,
+      "estimatedSavingsMid": 242,
+      "estimatedSavingsHigh": 665,
+      "scoreCaps": [
+        {
+          "cap": 82,
+          "reason": "market value is heuristic-only with no matching comps"
+        },
+        {
+          "cap": 76,
+          "reason": "low comp confidence and missing size"
+        },
+        {
+          "cap": 70,
+          "reason": "use-case mismatch for road/commute/tri/trainer goals"
+        }
+      ],
+      "reasons": [
+        "Speculative value signal: repair-adjusted midpoint $50 is below conservative heuristic value $292, but needs manual comp verification.",
+        "Repair-adjusted midpoint $50 is meaningfully below confidence-adjusted market value $292."
+      ],
+      "cautions": [
+        "Fit uncertainty: No size listed.",
+        "Comparable-value confidence is low; manually inspect included search links.",
+        "Use-case mismatch: mountain is usually less ideal for your road/commute/tri/trainer goals."
+      ],
+      "questionsForSeller": [
+        "What is the exact frame size, and how tall was the rider?",
+        "Is the bike currently rideable and safe to test ride?",
+        "Any crashes, frame cracks, dents, or carbon damage?",
+        "When were the chain, tires, brake pads, and cables last replaced?",
+        "Do the gears shift through every gear and do both brakes work well?",
+        "Can you share the serial number or proof of ownership before meeting?",
+        "Would clip-on aero bars fit safely on the handlebar, and is the fit comfortable in an aero position?"
+      ],
+      "buyerBucket": {
+        "id": "likely_pass",
+        "label": "Likely pass",
+        "rank": 0,
+        "reason": "Poor value, repair risk, or use-case mismatch."
+      },
+      "buyerPriority": 71
+    },
+    "curation": {
+      "status": "undecided",
+      "carriedForward": false
+    }
+  },
+  {
+    "listing": {
+      "url": "https://www.facebook.com/marketplace/item/1594523709345079/",
+      "source": "facebook",
+      "title": "Centurion bike",
+      "price": 100,
+      "location": "Federal Way, WA",
+      "listedAgeText": "Listed in Federal Way, WA",
+      "imageUrl": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/715525899_1538930927746353_2882732979946111153_n.jpg?stp=c0.87.526.526a_dst-jpg_p526x395_tt6&_nc_cat=107&ccb=1-7&_nc_sid=92e707&_nc_ohc=85GZdPv6P2oQ7kNvwGDA37U&_nc_oc=AdpMhFxzUUDPmtYS90I1Ux1yII2q3Yyd6Zdrr4vLE-jgas5-yVul4ZGdWIURUOj3TvM&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=xS3jTeIfpp7SBwdRE7ChkA&_nc_ss=7b2a8&oh=00_Af804s1ubbuP8xGxP0Qq2Z86U4gTIqB3XNek7gTaKgdlZQ&oe=6A24B3A8",
+      "cardText": "$100 Centurion bike Federal Way, WA",
+      "discoveredAt": "2026-06-02T15:32:20.971Z",
+      "description": "· In stock\nNeed a tune and probably some tubes. 23in frame. make offer obo. Best bike I ever rode.\nFederal Way, WA · Location is approximate",
+      "coreText": "Centurion bike · In stock Need a tune and probably some tubes. 23in frame. make offer obo. Best bike I ever rode. Federal Way, WA · Location is approximate Centurion bike $100 · In stock Listed in Federal Way, WA Message Details Condition Used – good Need a tune and probably some tubes. 23in frame. make offer obo. Best bike I ever rode. Federal Way, WA · Location is approximate $100 Centurion bike Federal Way, WA",
+      "rawText": " \n1 unread chats\n1\nMarketplace\nBrowse all\nJobs\nNotifications\nInbox\nMarketplace access\nBuying\nSelling\nCreate new listing\nCreate multiple listings\nLocation\nSeattle, Washington\n \n · Within 20 mi\nCategories\nVehicles\nProperty for rent\nClassifieds\nClothing\nElectronics\nEntertainment\nFamily\nFree stuff\nGarden and outdoors\nHobbies\nHome goods\nHome improvement supplies\nMusical instruments\nOffice supplies\nPet supplies\nProperty for sale\nSporting goods\nToys and games\nBuy-and-sell groups\nCenturion bike\n$100\n \n · In stock\nListed in Federal Way, WA\nMessage\nDetails\nCondition\nUsed – good\nNeed a tune and probably some tubes. 23in frame. make offer obo. Best bike I ever rode.\nFederal Way, WA · Location is approximate\nSeller information\nSeller details\nBo Molthen\n(15)\nHighly rated on Marketplace\nJoined Facebook in 2009\nSend seller a message\nSend\nToday's picks\nSeattle\n \n · 20 mi\n$200\nRoad Bike women 16 speed 47cm\nIssaquah, WA\nJust listed\n$250\nSpecialized Road Bike\nSeattle, WA\nJust listed\nPending\n \n·\n$12\nShimano SPD pedals\nRenton, WA\n$300\nSTP training time is here! Specialized Dolce women’s bike. Ultralight frame, carbon fiber forks.\nYelm, WA\n$200\nSpecialized road bike\nEverett, WA\n$250\nSpecialized Allez Road Bike\nLake Stevens, WA\nJust listed\n$300\nTrek Alpha 1.5\nPuyallup, WA\nJust listed\n$275\nFuji Ace 650 Kids youth Road bike 27.5\nRedmond, WA\n$250\nSpecialized Allez road bike\nEphrata, WA\n$400\nFelt Triathlon Bike\nSeattle, WA\nJust listed\n$280\nSpecialized Sequoia Comp Road Bike\nEverett, WA\n$190\nBike\nSeattle, WA\nJust listed\n$200\nSpecialized Roubaix Bike\nMill Creek, WA\n$250\nRaleigh EC 70x\nSeattle, WA\n$230\n2010 Cannondale CAAD8\nYakima, WA\n$350\nFuji Roubaix (58CM)\nSeattle, WA\n$250\nScattante w670 road bike\nSeattle, WA\n$325\nWomen’s 2009 Trek 2.1\nSeattle, WA\n$260\nRoad Bike ($260 OBO)\nSeattle, WA\n$280\nFuji Roubaix Road Bike - Size XXS (46cm) | Great Condition!\nFederal Way, WA",
+      "sellerName": "Bo Molthen",
+      "detailStatus": "loaded",
+      "detailQuality": "title visible, price visible, 5 detail marker(s)",
+      "detailedAt": "2026-06-02T15:33:13.961Z",
+      "itemClassification": {
+        "include": true,
+        "type": "sparse_possible_adult_bike",
+        "confidence": 0.45,
+        "reason": "Sparse listing appears to be an adult bike but needs manual verification."
+      }
+    },
+    "analysis": {
+      "category": "unknown",
+      "categoryConfidence": 0.25,
+      "material": "unknown",
+      "brakeType": "unknown",
+      "conditionSignals": [],
+      "positiveSignals": [],
+      "riskSignals": [],
+      "issues": [],
+      "repairEstimate": {
+        "items": [],
+        "low": 0,
+        "high": 0,
+        "mid": 0,
+        "risk": "none",
+        "notes": [
+          "No explicit repair items detected; still budget for a safety check if maintenance history is unknown."
+        ]
+      },
+      "fitAssessment": {
+        "score": 58,
+        "label": "No size listed",
+        "notes": [
+          "Estimated road-bike target: about 56cm, with personal fit variation.",
+          "Ask seller for frame size and rider height before visiting."
+        ]
+      },
+      "useCaseAssessment": {
+        "commuteScore": 45,
+        "triathlonScore": 35,
+        "trainerScore": 45,
+        "overallScore": 39.5,
+        "notes": [
+          "Unknown category; score is conservative until the bike type is verified."
+        ]
+      },
+      "summary": "Unidentified bike appears to be an unknown listing with no explicit repair issues detected. Use-case score: 40/100.",
+      "itemClassification": {
+        "include": true,
+        "type": "sparse_possible_adult_bike",
+        "confidence": 0.45,
+        "reason": "Sparse listing appears to be an adult bike but needs manual verification."
+      },
+      "qualityFlags": [
+        {
+          "label": "Sparse listing",
+          "level": "warn"
+        },
+        {
+          "label": "Missing size",
+          "level": "warn"
+        },
+        {
+          "label": "Category uncertain",
+          "level": "warn"
+        }
+      ]
+    },
+    "comparable": {
+      "version": 3,
+      "query": "RockShox Bicycle Flavoring used bike value",
+      "profile": {
+        "identityKey": "unknown|unknown|unknown",
+        "category": "unknown",
+        "material": "unknown",
+        "brakeType": "unknown",
+        "itemType": "sparse_possible_adult_bike",
+        "tokens": {}
+      },
+      "searchUrls": [
+        "https://duckduckgo.com/?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.ebay.com/sch/i.html?_nkw=RockShox%20Bicycle%20Flavoring%20used%20bike%20value&LH_Sold=1&LH_Complete=1",
+        "https://www.bicyclebluebook.com/value-guide/search/?content=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.pinkbike.com/buysell/list/?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.facebook.com/marketplace/search/?query=RockShox+Bicycle+Flavoring+used+bike+value&exact=false&radius=25",
+        "https://offerup.com/search?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.theproscloset.com/search?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://buycycle.com/en-us/search?query=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.google.com/search?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value%20site%3Acraigslist.org%20bicycle",
+        "https://99spokes.com/search?query=RockShox%20Bicycle%20Flavoring%20used%20bike%20value"
+      ],
+      "observedPrices": [],
+      "estimatedMarketValueLow": 136,
+      "estimatedMarketValueHigh": 333,
+      "estimatedMarketValueMid": 235,
+      "confidence": "low",
+      "compSummary": {
+        "candidateCount": 3,
+        "nonHeuristicCount": 0,
+        "exactMatchCount": 0,
+        "strongMatchCount": 0,
+        "soldCount": 0,
+        "totalWeight": 0,
+        "sourceCounts": {
+          "heuristic": 3
+        }
+      },
+      "comparableCandidates": [
+        {
+          "title": "Heuristic midpoint estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 235,
+          "normalizedPrice": 235,
+          "matchScore": 56,
+          "weight": 0.36
+        },
+        {
+          "title": "Heuristic low estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 136,
+          "normalizedPrice": 136,
+          "matchScore": 52,
+          "weight": 0.22
+        },
+        {
+          "title": "Heuristic high estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 333,
+          "normalizedPrice": 333,
+          "matchScore": 52,
+          "weight": 0.22
+        }
+      ],
+      "sources": [
+        {
+          "label": "Heuristic value model",
+          "url": "local://heuristic-value-model",
+          "snippet": "Heuristic model from category=unknown, brand=unknown, model=unknown, drivetrain=unknown, material=unknown, year=unknown; asking price is not used as a market-value anchor.",
+          "prices": [
+            136,
+            235,
+            333
+          ]
+        },
+        {
+          "label": "DuckDuckGo result 1",
+          "url": "https://duckduckgo.com/html/?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+          "snippet": "--> DuckDuckGo DuckDuckGo Unfortunately, bots use DuckDuckGo too. Please complete the following challenge to confirm this search was made by a human. Select all squares containing a duck: Submit Images not loading? Please email the following code to: error-lite@duckduckgo.com Code: d4cd0dabcf4caa22ad92fab40844c786 here . //-->",
+          "prices": []
+        }
+      ],
+      "notes": [
+        "No matching local/manual comps were found; estimate leans heavily on identity-based heuristic and search links.",
+        "0 non-heuristic comparable(s) used after source weighting and outlier checks; confidence is low.",
+        "Active asking comps are discounted toward likely sale value; retailer/certified-used prices are discounted because they include service/warranty margin.",
+        "Heuristic model from category=unknown, brand=unknown, model=unknown, drivetrain=unknown, material=unknown, year=unknown; asking price is not used as a market-value anchor."
+      ],
+      "fetchedAt": "2026-05-28T08:09:53.731Z"
+    },
+    "score": {
+      "total": 57,
+      "rawTotal": 57,
+      "label": "Only if details check out",
+      "dealGrade": "fair-good",
+      "dealLabel": "Slightly under market",
+      "dealRatio": 0.74,
+      "valueScore": 78,
+      "useFitScore": 40,
+      "sizeFitScore": 58,
+      "repairScore": 95,
+      "riskScore": 70,
+      "effectiveCostLow": 100,
+      "effectiveCostHigh": 100,
+      "effectiveCostMid": 100,
+      "marketValueForScoring": 136,
+      "estimatedSavingsLow": 36,
+      "estimatedSavingsMid": 36,
+      "estimatedSavingsHigh": 233,
+      "scoreCaps": [
+        {
+          "cap": 82,
+          "reason": "market value is heuristic-only with no matching comps"
+        },
+        {
+          "cap": 76,
+          "reason": "low comp confidence and missing size"
+        },
+        {
+          "cap": 70,
+          "reason": "sparse adult-bike classification needs manual verification"
+        },
+        {
+          "cap": 72,
+          "reason": "bike category is uncertain"
+        }
+      ],
+      "reasons": [
+        "Repair-adjusted midpoint $100 is meaningfully below confidence-adjusted market value $136."
+      ],
+      "cautions": [
+        "Fit uncertainty: No size listed.",
+        "Comparable-value confidence is low; manually inspect included search links.",
+        "Sparse listing: title suggests an adult bike, but details are too limited to verify fit, condition, or value."
+      ],
+      "questionsForSeller": [
+        "What is the exact frame size, and how tall was the rider?",
+        "Is the bike currently rideable and safe to test ride?",
+        "Any crashes, frame cracks, dents, or carbon damage?",
+        "When were the chain, tires, brake pads, and cables last replaced?",
+        "Do the gears shift through every gear and do both brakes work well?",
+        "Can you share the serial number or proof of ownership before meeting?",
+        "Would clip-on aero bars fit safely on the handlebar, and is the fit comfortable in an aero position?"
+      ],
+      "buyerBucket": {
+        "id": "likely_pass",
+        "label": "Likely pass",
+        "rank": 0,
+        "reason": "Poor value, repair risk, or use-case mismatch."
+      },
+      "buyerPriority": 60
+    },
+    "curation": {
+      "status": "undecided",
+      "carriedForward": false
+    }
+  },
+  {
+    "listing": {
+      "url": "https://www.facebook.com/marketplace/item/1521118796050448/",
+      "source": "facebook",
+      "title": "Folding ladder",
+      "price": 100,
+      "location": "Port Orchard, WA",
+      "listedAgeText": "Listed 12 hours ago in Port Orchard, WA",
+      "imageUrl": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/714303597_1612784869792406_6185209511698341060_n.jpg?stp=c0.87.526.526a_dst-jpg_p526x395_tt6&_nc_cat=107&ccb=1-7&_nc_sid=92e707&_nc_ohc=tW6ef2CkzpEQ7kNvwF6CLSE&_nc_oc=AdrnCSuu2KcRp_j_mHDjFHHvOBcZM0BBDsu049iRwWiKUuXIJYw9tvJg5LJHeAu1rpE&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=5Xy9Hh2vYPRJNLauOep02w&_nc_ss=7b2a8&oh=00_Af-9mpHZswgPZPy_qS8sadLsvct7kMQhhki7nPdEtGVTEw&oe=6A24D512",
+      "cardText": "$100 Folding ladder Port Orchard, WA",
+      "discoveredAt": "2026-06-02T15:32:21.000Z",
+      "description": "Folding ladder\nPort Orchard, WA · Location is approximate",
+      "coreText": "Folding ladder Folding ladder Port Orchard, WA · Location is approximate Folding ladder $100 Listed 12 hours ago in Port Orchard, WA Message Details Condition Used – good Folding ladder Port Orchard, WA · Location is approximate $100 Folding ladder Port Orchard, WA",
+      "rawText": " \n1 unread chats\n1\nMarketplace\nBrowse all\nJobs\nNotifications\nInbox\nMarketplace access\nBuying\nSelling\nCreate new listing\nCreate multiple listings\nLocation\nSeattle, Washington\n \n · Within 20 mi\nCategories\nVehicles\nProperty for rent\nClassifieds\nClothing\nElectronics\nEntertainment\nFamily\nFree stuff\nGarden and outdoors\nHobbies\nHome goods\nHome improvement supplies\nMusical instruments\nOffice supplies\nPet supplies\nProperty for sale\nSporting goods\nToys and games\nBuy-and-sell groups\nFolding ladder\n$100\nListed 12 hours ago in Port Orchard, WA\nMessage\nDetails\nCondition\nUsed – good\nFolding ladder\nPort Orchard, WA · Location is approximate\nSeller information\nSeller details\nMichael Hanson\nJoined Facebook in 2010\nSend seller a message\nSend\nToday's picks\nSeattle\n \n · 20 mi\n$200\nRoad Bike women 16 speed 47cm\nIssaquah, WA\nJust listed\n$250\nSpecialized Road Bike\nSeattle, WA\nJust listed\nPending\n \n·\n$12\nShimano SPD pedals\nRenton, WA\n$300\nSTP training time is here! Specialized Dolce women’s bike. Ultralight frame, carbon fiber forks.\nYelm, WA\n$200\nSpecialized road bike\nEverett, WA\n$250\nSpecialized Allez Road Bike\nLake Stevens, WA\nJust listed\n$300\nTrek Alpha 1.5\nPuyallup, WA\nJust listed\n$275\nFuji Ace 650 Kids youth Road bike 27.5\nRedmond, WA\n$250\nSpecialized Allez road bike\nEphrata, WA\n$400\nFelt Triathlon Bike\nSeattle, WA\nJust listed\n$280\nSpecialized Sequoia Comp Road Bike\nEverett, WA\n$190\nBike\nSeattle, WA\nJust listed\n$200\nSpecialized Roubaix Bike\nMill Creek, WA\n$250\nRaleigh EC 70x\nSeattle, WA\n$230\n2010 Cannondale CAAD8\nYakima, WA\n$350\nFuji Roubaix (58CM)\nSeattle, WA\n$250\nScattante w670 road bike\nSeattle, WA\n$325\nWomen’s 2009 Trek 2.1\nSeattle, WA\n$260\nRoad Bike ($260 OBO)\nSeattle, WA\n$280\nFuji Roubaix Road Bike - Size XXS (46cm) | Great Condition!\nFederal Way, WA",
+      "sellerName": "Michael Hanson",
+      "detailStatus": "loaded",
+      "detailQuality": "title visible, price visible, 5 detail marker(s)",
+      "detailedAt": "2026-06-02T15:33:20.176Z",
+      "itemClassification": {
+        "include": true,
+        "type": "sparse_possible_adult_bike",
+        "confidence": 0.45,
+        "reason": "Sparse listing appears to be an adult bike but needs manual verification."
+      }
+    },
+    "analysis": {
+      "category": "unknown",
+      "categoryConfidence": 0.1,
+      "material": "unknown",
+      "brakeType": "unknown",
+      "conditionSignals": [],
+      "positiveSignals": [],
+      "riskSignals": [],
+      "issues": [],
+      "repairEstimate": {
+        "items": [],
+        "low": 0,
+        "high": 0,
+        "mid": 0,
+        "risk": "none",
+        "notes": [
+          "No explicit repair items detected; still budget for a safety check if maintenance history is unknown."
+        ]
+      },
+      "fitAssessment": {
+        "score": 58,
+        "label": "No size listed",
+        "notes": [
+          "Estimated road-bike target: about 56cm, with personal fit variation.",
+          "Ask seller for frame size and rider height before visiting."
+        ]
+      },
+      "useCaseAssessment": {
+        "commuteScore": 45,
+        "triathlonScore": 35,
+        "trainerScore": 45,
+        "overallScore": 39.5,
+        "notes": [
+          "Unknown category; score is conservative until the bike type is verified."
+        ]
+      },
+      "summary": "Unidentified bike appears to be an unknown listing with no explicit repair issues detected. Use-case score: 40/100.",
+      "itemClassification": {
+        "include": true,
+        "type": "sparse_possible_adult_bike",
+        "confidence": 0.45,
+        "reason": "Sparse listing appears to be an adult bike but needs manual verification."
+      },
+      "qualityFlags": [
+        {
+          "label": "Sparse listing",
+          "level": "warn"
+        },
+        {
+          "label": "Missing size",
+          "level": "warn"
+        },
+        {
+          "label": "Low detail",
+          "level": "warn"
+        },
+        {
+          "label": "Category uncertain",
+          "level": "warn"
+        }
+      ]
+    },
+    "comparable": {
+      "version": 3,
+      "query": "RockShox Bicycle Flavoring used bike value",
+      "profile": {
+        "identityKey": "unknown|unknown|unknown",
+        "category": "unknown",
+        "material": "unknown",
+        "brakeType": "unknown",
+        "itemType": "sparse_possible_adult_bike",
+        "tokens": {}
+      },
+      "searchUrls": [
+        "https://duckduckgo.com/?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.ebay.com/sch/i.html?_nkw=RockShox%20Bicycle%20Flavoring%20used%20bike%20value&LH_Sold=1&LH_Complete=1",
+        "https://www.bicyclebluebook.com/value-guide/search/?content=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.pinkbike.com/buysell/list/?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.facebook.com/marketplace/search/?query=RockShox+Bicycle+Flavoring+used+bike+value&exact=false&radius=25",
+        "https://offerup.com/search?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.theproscloset.com/search?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://buycycle.com/en-us/search?query=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.google.com/search?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value%20site%3Acraigslist.org%20bicycle",
+        "https://99spokes.com/search?query=RockShox%20Bicycle%20Flavoring%20used%20bike%20value"
+      ],
+      "observedPrices": [],
+      "estimatedMarketValueLow": 136,
+      "estimatedMarketValueHigh": 333,
+      "estimatedMarketValueMid": 235,
+      "confidence": "low",
+      "compSummary": {
+        "candidateCount": 3,
+        "nonHeuristicCount": 0,
+        "exactMatchCount": 0,
+        "strongMatchCount": 0,
+        "soldCount": 0,
+        "totalWeight": 0,
+        "sourceCounts": {
+          "heuristic": 3
+        }
+      },
+      "comparableCandidates": [
+        {
+          "title": "Heuristic midpoint estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 235,
+          "normalizedPrice": 235,
+          "matchScore": 56,
+          "weight": 0.36
+        },
+        {
+          "title": "Heuristic low estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 136,
+          "normalizedPrice": 136,
+          "matchScore": 52,
+          "weight": 0.22
+        },
+        {
+          "title": "Heuristic high estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 333,
+          "normalizedPrice": 333,
+          "matchScore": 52,
+          "weight": 0.22
+        }
+      ],
+      "sources": [
+        {
+          "label": "Heuristic value model",
+          "url": "local://heuristic-value-model",
+          "snippet": "Heuristic model from category=unknown, brand=unknown, model=unknown, drivetrain=unknown, material=unknown, year=unknown; asking price is not used as a market-value anchor.",
+          "prices": [
+            136,
+            235,
+            333
+          ]
+        },
+        {
+          "label": "DuckDuckGo result 1",
+          "url": "https://duckduckgo.com/html/?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+          "snippet": "--> DuckDuckGo DuckDuckGo Unfortunately, bots use DuckDuckGo too. Please complete the following challenge to confirm this search was made by a human. Select all squares containing a duck: Submit Images not loading? Please email the following code to: error-lite@duckduckgo.com Code: d4cd0dabcf4caa22ad92fab40844c786 here . //-->",
+          "prices": []
+        }
+      ],
+      "notes": [
+        "No matching local/manual comps were found; estimate leans heavily on identity-based heuristic and search links.",
+        "0 non-heuristic comparable(s) used after source weighting and outlier checks; confidence is low.",
+        "Active asking comps are discounted toward likely sale value; retailer/certified-used prices are discounted because they include service/warranty margin.",
+        "Heuristic model from category=unknown, brand=unknown, model=unknown, drivetrain=unknown, material=unknown, year=unknown; asking price is not used as a market-value anchor."
+      ],
+      "fetchedAt": "2026-05-28T08:09:53.731Z"
+    },
+    "score": {
+      "total": 57,
+      "rawTotal": 57,
+      "label": "Only if details check out",
+      "dealGrade": "fair-good",
+      "dealLabel": "Slightly under market",
+      "dealRatio": 0.74,
+      "valueScore": 78,
+      "useFitScore": 40,
+      "sizeFitScore": 58,
+      "repairScore": 95,
+      "riskScore": 70,
+      "effectiveCostLow": 100,
+      "effectiveCostHigh": 100,
+      "effectiveCostMid": 100,
+      "marketValueForScoring": 136,
+      "estimatedSavingsLow": 36,
+      "estimatedSavingsMid": 36,
+      "estimatedSavingsHigh": 233,
+      "scoreCaps": [
+        {
+          "cap": 82,
+          "reason": "market value is heuristic-only with no matching comps"
+        },
+        {
+          "cap": 76,
+          "reason": "low comp confidence and missing size"
+        },
+        {
+          "cap": 72,
+          "reason": "listing description is too sparse to verify condition/value"
+        },
+        {
+          "cap": 70,
+          "reason": "sparse adult-bike classification needs manual verification"
+        },
+        {
+          "cap": 72,
+          "reason": "bike category is uncertain"
+        }
+      ],
+      "reasons": [
+        "Repair-adjusted midpoint $100 is meaningfully below confidence-adjusted market value $136."
+      ],
+      "cautions": [
+        "Fit uncertainty: No size listed.",
+        "Comparable-value confidence is low; manually inspect included search links.",
+        "Sparse listing: title suggests an adult bike, but details are too limited to verify fit, condition, or value."
+      ],
+      "questionsForSeller": [
+        "What is the exact frame size, and how tall was the rider?",
+        "Is the bike currently rideable and safe to test ride?",
+        "Any crashes, frame cracks, dents, or carbon damage?",
+        "When were the chain, tires, brake pads, and cables last replaced?",
+        "Do the gears shift through every gear and do both brakes work well?",
+        "Can you share the serial number or proof of ownership before meeting?",
+        "Would clip-on aero bars fit safely on the handlebar, and is the fit comfortable in an aero position?"
+      ],
+      "buyerBucket": {
+        "id": "likely_pass",
+        "label": "Likely pass",
+        "rank": 0,
+        "reason": "Poor value, repair risk, or use-case mismatch."
+      },
+      "buyerPriority": 60
+    },
+    "curation": {
+      "status": "undecided",
+      "carriedForward": false
+    }
+  },
+  {
+    "listing": {
+      "url": "https://www.facebook.com/marketplace/item/1315136926710497/",
+      "source": "facebook",
+      "title": "Jetson Electric Bike",
+      "price": 280,
+      "location": "Kirkland, WA",
+      "listedAgeText": "Listed 14 hours ago in Kirkland, WA",
+      "imageUrl": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/710756007_2096252277914718_6947927411908915659_n.jpg?stp=c0.87.526.526a_dst-jpg_p526x395_tt6&_nc_cat=102&ccb=1-7&_nc_sid=92e707&_nc_ohc=JXWoCKg2Js0Q7kNvwFdSaFT&_nc_oc=AdoispxYB8mlbFlPusSWkWRlrqsn1Xw5NYHHfry9HA4-MZWRmHbdYZjC8wemF9OxR4M&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=sQNOezt0ZOU8t8xT-Zx9vg&_nc_ss=7b2a8&oh=00_Af_MUxW7UYqxyoNpmptRJk0qIHjJmLVan3h6mrXkqPGCBw&oe=6A24DB73",
+      "cardText": "$280 Jetson Electric Bike Kirkland, WA",
+      "discoveredAt": "2026-06-02T15:32:05.395Z",
+      "description": "Jetson Haze. It has a few stratches shown in the pictures, it still runs great.\nKirkland, WA · Location is approximate",
+      "coreText": "Jetson Electric Bike Jetson Haze. It has a few stratches shown in the pictures, it still runs great. Kirkland, WA · Location is approximate Jetson Electric Bike $280 Listed 14 hours ago in Kirkland, WA Message Details Condition Used – good Jetson Haze. It has a few stratches shown in the pictures, it still runs great. Kirkland, WA · Location is approximate $280 Jetson Electric Bike Kirkland, WA",
+      "rawText": " \n1 unread chats\n1\nMarketplace\nBrowse all\nJobs\nNotifications\nInbox\nMarketplace access\nBuying\nSelling\nCreate new listing\nCreate multiple listings\nLocation\nSeattle, Washington\n \n · Within 20 mi\nCategories\nVehicles\nProperty for rent\nClassifieds\nClothing\nElectronics\nEntertainment\nFamily\nFree stuff\nGarden and outdoors\nHobbies\nHome goods\nHome improvement supplies\nMusical instruments\nOffice supplies\nPet supplies\nProperty for sale\nSporting goods\nToys and games\nBuy-and-sell groups\nJetson Electric Bike\n$280\nListed 14 hours ago in Kirkland, WA\nMessage\nDetails\nCondition\nUsed – good\nJetson Haze. It has a few stratches shown in the pictures, it still runs great. \nKirkland, WA · Location is approximate\nSeller information\nSeller details\nPedro Boji\nJoined Facebook in 2007\nSend seller a message\nSend\nToday's picks\nSeattle\n \n · 20 mi\n$200\nRoad Bike women 16 speed 47cm\nIssaquah, WA\nJust listed\n$250\nSpecialized Road Bike\nSeattle, WA\nJust listed\nPending\n \n·\n$12\nShimano SPD pedals\nRenton, WA\n$300\nSTP training time is here! Specialized Dolce women’s bike. Ultralight frame, carbon fiber forks.\nYelm, WA\n$200\nSpecialized road bike\nEverett, WA\n$250\nSpecialized Allez Road Bike\nLake Stevens, WA\nJust listed\n$300\nTrek Alpha 1.5\nPuyallup, WA\nJust listed\n$275\nFuji Ace 650 Kids youth Road bike 27.5\nRedmond, WA\n$250\nSpecialized Allez road bike\nEphrata, WA\n$400\nFelt Triathlon Bike\nSeattle, WA\nJust listed\n$280\nSpecialized Sequoia Comp Road Bike\nEverett, WA\n$190\nBike\nSeattle, WA\nJust listed\n$200\nSpecialized Roubaix Bike\nMill Creek, WA\n$250\nRaleigh EC 70x\nSeattle, WA\n$230\n2010 Cannondale CAAD8\nYakima, WA\n$350\nFuji Roubaix (58CM)\nSeattle, WA\n$250\nScattante w670 road bike\nSeattle, WA\n$325\nWomen’s 2009 Trek 2.1\nSeattle, WA\n$260\nRoad Bike ($260 OBO)\nSeattle, WA\n$280\nFuji Roubaix Road Bike - Size XXS (46cm) | Great Condition!\nFederal Way, WA",
+      "sellerName": "Pedro Boji",
+      "detailStatus": "loaded",
+      "detailQuality": "title visible, price visible, 5 detail marker(s)",
+      "detailedAt": "2026-06-02T15:32:44.649Z",
+      "itemClassification": {
+        "include": true,
+        "type": "complete_bike",
+        "confidence": 0.9,
+        "reason": "Contains complete-bike wording or rideable-bike details."
+      }
+    },
+    "analysis": {
+      "category": "e-bike",
+      "categoryConfidence": 0.7,
+      "material": "unknown",
+      "brakeType": "unknown",
+      "comparableIdentity": "e-bike",
+      "conditionSignals": [],
+      "positiveSignals": [],
+      "riskSignals": [],
+      "issues": [],
+      "repairEstimate": {
+        "items": [],
+        "low": 0,
+        "high": 0,
+        "mid": 0,
+        "risk": "none",
+        "notes": [
+          "No explicit repair items detected; still budget for a safety check if maintenance history is unknown."
+        ]
+      },
+      "fitAssessment": {
+        "score": 58,
+        "label": "No size listed",
+        "notes": [
+          "Estimated road-bike target: about 56cm, with personal fit variation.",
+          "Ask seller for frame size and rider height before visiting."
+        ]
+      },
+      "useCaseAssessment": {
+        "commuteScore": 78,
+        "triathlonScore": 5,
+        "trainerScore": 20,
+        "overallScore": 10.75,
+        "notes": [
+          "E-bikes can commute well but do not fit triathlon/trainer goals."
+        ]
+      },
+      "summary": "Unidentified bike appears to be an e-bike listing with no explicit repair issues detected. Use-case score: 11/100.",
+      "itemClassification": {
+        "include": true,
+        "type": "complete_bike",
+        "confidence": 0.9,
+        "reason": "Contains complete-bike wording or rideable-bike details."
+      },
+      "qualityFlags": [
+        {
+          "label": "Missing size",
+          "level": "warn"
+        },
+        {
+          "label": "Use-case mismatch",
+          "level": "bad"
+        }
+      ]
+    },
+    "comparable": {
+      "version": 3,
+      "query": "e-bike used bike value",
+      "profile": {
+        "identity": "e-bike",
+        "identityKey": "e-bike|unknown|unknown",
+        "category": "e-bike",
+        "material": "unknown",
+        "brakeType": "unknown",
+        "itemType": "sparse_possible_adult_bike",
+        "tokens": {}
+      },
+      "searchUrls": [
+        "https://duckduckgo.com/?q=e-bike%20used%20bike%20value",
+        "https://www.ebay.com/sch/i.html?_nkw=e-bike%20used%20bike%20value&LH_Sold=1&LH_Complete=1",
+        "https://www.bicyclebluebook.com/value-guide/search/?content=e-bike%20used%20bike%20value",
+        "https://www.pinkbike.com/buysell/list/?q=e-bike%20used%20bike%20value",
+        "https://www.facebook.com/marketplace/search/?query=e-bike+used+bike+value&exact=false&radius=25",
+        "https://offerup.com/search?q=e-bike%20used%20bike%20value",
+        "https://www.theproscloset.com/search?q=e-bike%20used%20bike%20value",
+        "https://buycycle.com/en-us/search?query=e-bike%20used%20bike%20value",
+        "https://www.google.com/search?q=e-bike%20used%20bike%20value%20site%3Acraigslist.org%20bicycle",
+        "https://99spokes.com/search?query=e-bike%20used%20bike%20value"
+      ],
+      "observedPrices": [],
+      "estimatedMarketValueLow": 519,
+      "estimatedMarketValueHigh": 1271,
+      "estimatedMarketValueMid": 895,
+      "confidence": "low",
+      "compSummary": {
+        "candidateCount": 3,
+        "nonHeuristicCount": 0,
+        "exactMatchCount": 0,
+        "strongMatchCount": 0,
+        "soldCount": 0,
+        "totalWeight": 0,
+        "sourceCounts": {
+          "heuristic": 3
+        }
+      },
+      "comparableCandidates": [
+        {
+          "title": "Heuristic midpoint estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 895,
+          "normalizedPrice": 895,
+          "matchScore": 56,
+          "weight": 0.36
+        },
+        {
+          "title": "Heuristic low estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 519,
+          "normalizedPrice": 519,
+          "matchScore": 52,
+          "weight": 0.22
+        },
+        {
+          "title": "Heuristic high estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 1271,
+          "normalizedPrice": 1271,
+          "matchScore": 52,
+          "weight": 0.22
+        }
+      ],
+      "sources": [
+        {
+          "label": "Heuristic value model",
+          "url": "local://heuristic-value-model",
+          "snippet": "Heuristic model from category=e-bike, brand=unknown, model=unknown, drivetrain=unknown, material=unknown, year=unknown; asking price is not used as a market-value anchor.",
+          "prices": [
+            519,
+            895,
+            1271
+          ]
+        },
+        {
+          "label": "DuckDuckGo result 1",
+          "url": "https://duckduckgo.com/html/?q=e-bike%20used%20bike%20value",
+          "snippet": "--> DuckDuckGo DuckDuckGo Unfortunately, bots use DuckDuckGo too. Please complete the following challenge to confirm this search was made by a human. Select all squares containing a duck: Submit Images not loading? Please email the following code to: error-lite@duckduckgo.com Code: d4cd0dabcf4caa22ad92fab40844c786 here . //-->",
+          "prices": []
+        }
+      ],
+      "notes": [
+        "No matching local/manual comps were found; estimate leans heavily on identity-based heuristic and search links.",
+        "0 non-heuristic comparable(s) used after source weighting and outlier checks; confidence is low.",
+        "Active asking comps are discounted toward likely sale value; retailer/certified-used prices are discounted because they include service/warranty margin.",
+        "Heuristic model from category=e-bike, brand=unknown, model=unknown, drivetrain=unknown, material=unknown, year=unknown; asking price is not used as a market-value anchor."
+      ],
+      "fetchedAt": "2026-05-28T08:09:59.439Z"
+    },
+    "score": {
+      "total": 56,
+      "rawTotal": 56,
+      "label": "Only if details check out",
+      "dealGrade": "speculative",
+      "dealLabel": "Speculative value",
+      "dealRatio": 0.54,
+      "valueScore": 90,
+      "useFitScore": 11,
+      "sizeFitScore": 58,
+      "repairScore": 95,
+      "riskScore": 82,
+      "effectiveCostLow": 280,
+      "effectiveCostHigh": 280,
+      "effectiveCostMid": 280,
+      "marketValueForScoring": 519,
+      "estimatedSavingsLow": 239,
+      "estimatedSavingsMid": 239,
+      "estimatedSavingsHigh": 991,
+      "scoreCaps": [
+        {
+          "cap": 82,
+          "reason": "market value is heuristic-only with no matching comps"
+        },
+        {
+          "cap": 76,
+          "reason": "low comp confidence and missing size"
+        },
+        {
+          "cap": 70,
+          "reason": "use-case mismatch for road/commute/tri/trainer goals"
+        }
+      ],
+      "reasons": [
+        "Speculative value signal: repair-adjusted midpoint $280 is below conservative heuristic value $519, but needs manual comp verification.",
+        "Repair-adjusted midpoint $280 is meaningfully below confidence-adjusted market value $519."
+      ],
+      "cautions": [
+        "Fit uncertainty: No size listed.",
+        "Comparable-value confidence is low; manually inspect included search links.",
+        "Use-case mismatch: e-bike is usually less ideal for your road/commute/tri/trainer goals."
+      ],
+      "questionsForSeller": [
+        "What is the exact frame size, and how tall was the rider?",
+        "Is the bike currently rideable and safe to test ride?",
+        "Any crashes, frame cracks, dents, or carbon damage?",
+        "When were the chain, tires, brake pads, and cables last replaced?",
+        "Do the gears shift through every gear and do both brakes work well?",
+        "Can you share the serial number or proof of ownership before meeting?",
+        "Would clip-on aero bars fit safely on the handlebar, and is the fit comfortable in an aero position?"
+      ],
+      "buyerBucket": {
+        "id": "likely_pass",
+        "label": "Likely pass",
+        "rank": 0,
+        "reason": "Poor value, repair risk, or use-case mismatch."
+      },
+      "buyerPriority": 60
+    },
+    "curation": {
+      "status": "undecided",
+      "carriedForward": false
+    }
+  },
+  {
+    "listing": {
+      "url": "https://www.facebook.com/marketplace/item/1006485888521520/",
+      "source": "facebook",
+      "title": "People Fixed bike",
+      "price": 140,
+      "location": "Seattle, WA",
+      "listedAgeText": "Listed 14 hours ago in Seattle, WA",
+      "imageUrl": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.84726-6/710592419_1724809021986636_8764732011750134719_n.jpg?stp=c90.0.540.540a_dst-jpg_p180x540_tt6&_nc_cat=103&ccb=1-7&_nc_sid=92e707&_nc_ohc=HE3oWxh9IhwQ7kNvwH6Q80T&_nc_oc=AdpH8mrgOWFGmfKL0a2f4CYVMkAA77LwrzAeO2QINwUHhljz9Icsaye7ypOqUIiZgfY&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=sQNOezt0ZOU8t8xT-Zx9vg&_nc_ss=7b2a8&oh=00_Af8fc-TUvc5-KIdRnjQoPV9KBcDAG-J1OMztyvFvr5udIQ&oe=6A24B443",
+      "cardText": "$140 People Fixed bike Seattle, WA",
+      "discoveredAt": "2026-06-02T15:32:05.395Z",
+      "description": "Used has new tire rubbers\nSeattle, WA · Location is approximate",
+      "coreText": "People Fixed bike Used has new tire rubbers Seattle, WA · Location is approximate People Fixed bike $140 Listed 14 hours ago in Seattle, WA Message Details Condition Used – good Used has new tire rubbers Seattle, WA · Location is approximate $140 People Fixed bike Seattle, WA",
+      "rawText": " \n1 unread chats\n1\nMarketplace\nBrowse all\nJobs\nNotifications\nInbox\nMarketplace access\nBuying\nSelling\nCreate new listing\nCreate multiple listings\nLocation\nSeattle, Washington\n \n · Within 20 mi\nCategories\nVehicles\nProperty for rent\nClassifieds\nClothing\nElectronics\nEntertainment\nFamily\nFree stuff\nGarden and outdoors\nHobbies\nHome goods\nHome improvement supplies\nMusical instruments\nOffice supplies\nPet supplies\nProperty for sale\nSporting goods\nToys and games\nBuy-and-sell groups\nPeople Fixed bike\n$140\nListed 14 hours ago in Seattle, WA\nMessage\nDetails\nCondition\nUsed – good\nUsed has new tire rubbers\nSeattle, WA · Location is approximate\nSeller information\nSeller details\nVincent Mai\n(50)\nHighly rated on Marketplace\nJoined Facebook in 2018\nSend seller a message\nSend\nToday's picks\nSeattle\n \n · 20 mi\n$250\nScattante w670 road bike\nSeattle, WA\n$40\nShimano Clipless Pedals\nKent, WA\nFREE\nKinetic Indoor Bike Trainer\nSeattle, WA\nJust listed\n$250\nSpecialized Road Bike\nSeattle, WA\n$150\nShimano Dura Ace 7970 Di2 10 Spd Shifter Set\nDelivered to you\n$99\nTriathlon Ironman Aerodynamic Water Bottle Storage\nDelivered to you\n$50\nShimano RC3 road bike shoes size 43\nDelivered to you\nJust listed\n$350\nTrek madone 3.1\nShoreline, WA\n$150\nShimano 105 5700 10-Speed Groupset - Low Mileage\nIssaquah, WA\n$350\nWomen's Scattante 570W (48cm) Road Bike\nSeattle, WA\n$100\nSize XS Jazz costume\nDelivered to you\n$80\nSpecialized Sirrus Aluminum Frame with Carbon Fork 56 cm\nBellevue, WA\n$75\nBike\nSeattle, WA\n$175\nBianchi Campione Road Bike\nKirkland, WA\n$15\nBike pedals with toe cages and straps\nLynnwood, WA\n$250\nRaleigh EC 70x\nSeattle, WA\n$43\nShimano RC1 Road Cycling Shoes Size 43 (US Men’s 8.8) – Like New\nDelivered to you\n$210\nSteel Trek Roadbike\nSeattle, WA\n$130\nSpecialized S-Works Carbon rail 143mm Saddle, Toupe\nSeattle, WA\n$250\nNishiki Prestige Bike (63”)\nSeattle, WA",
+      "sellerName": "Vincent Mai",
+      "detailStatus": "loaded",
+      "detailQuality": "title visible, price visible, 5 detail marker(s)",
+      "detailedAt": "2026-06-02T15:32:40.547Z",
+      "itemClassification": {
+        "include": true,
+        "type": "sparse_possible_adult_bike",
+        "confidence": 0.45,
+        "reason": "Sparse listing appears to be an adult bike but needs manual verification."
+      }
+    },
+    "analysis": {
+      "category": "unknown",
+      "categoryConfidence": 0.25,
+      "material": "unknown",
+      "brakeType": "unknown",
+      "conditionSignals": [],
+      "positiveSignals": [],
+      "riskSignals": [],
+      "issues": [],
+      "repairEstimate": {
+        "items": [],
+        "low": 0,
+        "high": 0,
+        "mid": 0,
+        "risk": "none",
+        "notes": [
+          "No explicit repair items detected; still budget for a safety check if maintenance history is unknown."
+        ]
+      },
+      "fitAssessment": {
+        "score": 58,
+        "label": "No size listed",
+        "notes": [
+          "Estimated road-bike target: about 56cm, with personal fit variation.",
+          "Ask seller for frame size and rider height before visiting."
+        ]
+      },
+      "useCaseAssessment": {
+        "commuteScore": 45,
+        "triathlonScore": 35,
+        "trainerScore": 45,
+        "overallScore": 39.5,
+        "notes": [
+          "Unknown category; score is conservative until the bike type is verified."
+        ]
+      },
+      "summary": "Unidentified bike appears to be an unknown listing with no explicit repair issues detected. Use-case score: 40/100.",
+      "itemClassification": {
+        "include": true,
+        "type": "sparse_possible_adult_bike",
+        "confidence": 0.45,
+        "reason": "Sparse listing appears to be an adult bike but needs manual verification."
+      },
+      "qualityFlags": [
+        {
+          "label": "Sparse listing",
+          "level": "warn"
+        },
+        {
+          "label": "Missing size",
+          "level": "warn"
+        },
+        {
+          "label": "Category uncertain",
+          "level": "warn"
+        }
+      ]
+    },
+    "comparable": {
+      "version": 3,
+      "query": "RockShox Bicycle Flavoring used bike value",
+      "profile": {
+        "identityKey": "unknown|unknown|unknown",
+        "category": "unknown",
+        "material": "unknown",
+        "brakeType": "unknown",
+        "itemType": "sparse_possible_adult_bike",
+        "tokens": {}
+      },
+      "searchUrls": [
+        "https://duckduckgo.com/?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.ebay.com/sch/i.html?_nkw=RockShox%20Bicycle%20Flavoring%20used%20bike%20value&LH_Sold=1&LH_Complete=1",
+        "https://www.bicyclebluebook.com/value-guide/search/?content=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.pinkbike.com/buysell/list/?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.facebook.com/marketplace/search/?query=RockShox+Bicycle+Flavoring+used+bike+value&exact=false&radius=25",
+        "https://offerup.com/search?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.theproscloset.com/search?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://buycycle.com/en-us/search?query=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.google.com/search?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value%20site%3Acraigslist.org%20bicycle",
+        "https://99spokes.com/search?query=RockShox%20Bicycle%20Flavoring%20used%20bike%20value"
+      ],
+      "observedPrices": [],
+      "estimatedMarketValueLow": 136,
+      "estimatedMarketValueHigh": 333,
+      "estimatedMarketValueMid": 235,
+      "confidence": "low",
+      "compSummary": {
+        "candidateCount": 3,
+        "nonHeuristicCount": 0,
+        "exactMatchCount": 0,
+        "strongMatchCount": 0,
+        "soldCount": 0,
+        "totalWeight": 0,
+        "sourceCounts": {
+          "heuristic": 3
+        }
+      },
+      "comparableCandidates": [
+        {
+          "title": "Heuristic midpoint estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 235,
+          "normalizedPrice": 235,
+          "matchScore": 56,
+          "weight": 0.36
+        },
+        {
+          "title": "Heuristic low estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 136,
+          "normalizedPrice": 136,
+          "matchScore": 52,
+          "weight": 0.22
+        },
+        {
+          "title": "Heuristic high estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 333,
+          "normalizedPrice": 333,
+          "matchScore": 52,
+          "weight": 0.22
+        }
+      ],
+      "sources": [
+        {
+          "label": "Heuristic value model",
+          "url": "local://heuristic-value-model",
+          "snippet": "Heuristic model from category=unknown, brand=unknown, model=unknown, drivetrain=unknown, material=unknown, year=unknown; asking price is not used as a market-value anchor.",
+          "prices": [
+            136,
+            235,
+            333
+          ]
+        },
+        {
+          "label": "DuckDuckGo result 1",
+          "url": "https://duckduckgo.com/html/?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+          "snippet": "--> DuckDuckGo DuckDuckGo Unfortunately, bots use DuckDuckGo too. Please complete the following challenge to confirm this search was made by a human. Select all squares containing a duck: Submit Images not loading? Please email the following code to: error-lite@duckduckgo.com Code: d4cd0dabcf4caa22ad92fab40844c786 here . //-->",
+          "prices": []
+        }
+      ],
+      "notes": [
+        "No matching local/manual comps were found; estimate leans heavily on identity-based heuristic and search links.",
+        "0 non-heuristic comparable(s) used after source weighting and outlier checks; confidence is low.",
+        "Active asking comps are discounted toward likely sale value; retailer/certified-used prices are discounted because they include service/warranty margin.",
+        "Heuristic model from category=unknown, brand=unknown, model=unknown, drivetrain=unknown, material=unknown, year=unknown; asking price is not used as a market-value anchor."
+      ],
+      "fetchedAt": "2026-05-28T08:09:53.731Z"
+    },
+    "score": {
+      "total": 41,
+      "rawTotal": 41,
+      "label": "Likely pass",
+      "dealGrade": "fair",
+      "dealLabel": "Fair price",
+      "dealRatio": 1.03,
+      "valueScore": 42,
+      "useFitScore": 40,
+      "sizeFitScore": 58,
+      "repairScore": 95,
+      "riskScore": 70,
+      "effectiveCostLow": 140,
+      "effectiveCostHigh": 140,
+      "effectiveCostMid": 140,
+      "marketValueForScoring": 136,
+      "estimatedSavingsLow": -4,
+      "estimatedSavingsMid": -4,
+      "estimatedSavingsHigh": 193,
+      "scoreCaps": [
+        {
+          "cap": 82,
+          "reason": "market value is heuristic-only with no matching comps"
+        },
+        {
+          "cap": 76,
+          "reason": "low comp confidence and missing size"
+        },
+        {
+          "cap": 72,
+          "reason": "listing description is too sparse to verify condition/value"
+        },
+        {
+          "cap": 70,
+          "reason": "sparse adult-bike classification needs manual verification"
+        },
+        {
+          "cap": 72,
+          "reason": "bike category is uncertain"
+        }
+      ],
+      "reasons": [
+        "No standout strengths detected; ranking is mostly conservative."
+      ],
+      "cautions": [
+        "Fit uncertainty: No size listed.",
+        "Comparable-value confidence is low; manually inspect included search links.",
+        "Sparse listing: title suggests an adult bike, but details are too limited to verify fit, condition, or value."
+      ],
+      "questionsForSeller": [
+        "What is the exact frame size, and how tall was the rider?",
+        "Is the bike currently rideable and safe to test ride?",
+        "Any crashes, frame cracks, dents, or carbon damage?",
+        "When were the chain, tires, brake pads, and cables last replaced?",
+        "Do the gears shift through every gear and do both brakes work well?",
+        "Can you share the serial number or proof of ownership before meeting?",
+        "Would clip-on aero bars fit safely on the handlebar, and is the fit comfortable in an aero position?"
+      ],
+      "buyerBucket": {
+        "id": "likely_pass",
+        "label": "Likely pass",
+        "rank": 0,
+        "reason": "Poor value, repair risk, or use-case mismatch."
+      },
+      "buyerPriority": 43
+    },
+    "curation": {
+      "status": "undecided",
+      "carriedForward": false
+    }
+  },
+  {
+    "listing": {
+      "url": "https://www.facebook.com/marketplace/item/2059500174635019/",
+      "source": "facebook",
+      "title": "Patagonia Super Pluma Gore-Tex Pro Jacket, Size Small, Lotus Green",
+      "price": 200,
+      "location": "$200Patagonia Super Pluma Gore-Tex Pro Jacket, Size Small, Lotus GreenSeattle, WA",
+      "listedAgeText": "Listed in Seattle, WA",
+      "imageUrl": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/711136245_856849326971047_2804354054634923938_n.jpg?stp=c0.87.526.526a_dst-jpg_p526x395_tt6&_nc_cat=104&ccb=1-7&_nc_sid=92e707&_nc_ohc=M5E6n_tRtPEQ7kNvwFu-425&_nc_oc=Adrx6Fir5IDfuF9z0gxMBMgUTSSnHAPqmGLUxmqjWhHyX6amf8zFPCqz5j5W9BUGUy8&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=Ur8Qos97dkJPzS6bbV9ClQ&_nc_ss=7b2a8&oh=00_Af9NmyR027l5giIh1WKTUYkxYpVZiVWlbu65Gw4ov8ZATw&oe=6A24B791",
+      "cardText": "$200Patagonia Super Pluma Gore-Tex Pro Jacket, Size Small, Lotus GreenSeattle, WA",
+      "discoveredAt": "2026-06-02T15:32:33.422Z",
+      "description": "· In stock\nVery good condition Patagonia Super Pluma Gore-Tex Pro jacket in size Small. Color is Lotus Green.\nThis jacket is in very good condition. It was worn less than 10x for road cycling. Due to the bright color, there are some dirt spots. However, the functionality of the jacket is unaffected. It's a great lightweight rain shell made of the best Gore-Tex fabric you can buy. It has kept me dry on bike rides during 5+ hour rides in some of the most intense \"atmospheric river\" events in the past year.\nThe color is a bit hard to photograph, so I've included a stock photo as well that shows the color.\nPatagonia is selling this used jacket for $329 right now: https://wornwear.patagonia.com/products/mens-super-pluma-jacket_83656_ltg?color=lotus-green&size=S&condition=GRADE_A\nSeattle, WA · Location is approximate",
+      "coreText": "Patagonia Super Pluma Gore-Tex Pro Jacket, Size Small, Lotus Green · In stock Very good condition Patagonia Super Pluma Gore-Tex Pro jacket in size Small. Color is Lotus Green. This jacket is in very good condition. It was worn less than 10x for road cycling. Due to the bright color, there are some dirt spots. However, the functionality of the jacket is unaffected. It's a great lightweight rain shell made of the best Gore-Tex fabric you can buy. It has kept me dry on bike rides during 5+ hour rides in some of the most intense \"atmospheric river\" events in the past year. The color is a bit hard to photograph, so I've included a stock photo as well that shows the color. Patagonia is selling this used jacket for $329 right now: https://wornwear.patagonia.com/products/mens-super-pluma-jacket_83656_ltg?color=lotus-green&size=S&condition=GRADE_A Seattle, WA · Location is approximate Patagonia Super Pluma Gore-Tex Pro Jacket, Size Small, Lotus Green $200 · In stock Listed in Seattle, WA Message Details Condition Used – good Very good condition Patagonia Super Pluma Gore-Tex Pro jacket in size Small. Color is Lotus Green. This jacket is in very good condition. It was worn less than 10x for road cycling. Due to the bright color, there are some dirt spots. However, the functionality of the jacket is unaffected. It's a great lightweight rain shell made of the best Gore-Tex fabric you can buy. It has kept me dry on bike rides during 5+ hour rides in some of the most intense \"atmospheric river\" events in the past year. The color is a bit hard to photograph, so I've included a stock photo as well that shows the color. Patagonia is selling this used jacket for $329 right now: https://wornwear.patagonia.com/products/mens-super-pluma-jacket_83656_ltg?color=lotus-green&size=S&condition=GRADE_A Seattle, WA · Location is approximate $200Patagonia Super Pluma Gore-Tex Pro Jacket, Size Small, Lotus GreenSeattle, WA",
+      "rawText": " \n1 unread chats\n1\nMarketplace\nBrowse all\nJobs\nNotifications\nInbox\nMarketplace access\nBuying\nSelling\nCreate new listing\nCreate multiple listings\nLocation\nSeattle, Washington\n \n · Within 20 mi\nCategories\nVehicles\nProperty for rent\nClassifieds\nClothing\nElectronics\nEntertainment\nFamily\nFree stuff\nGarden and outdoors\nHobbies\nHome goods\nHome improvement supplies\nMusical instruments\nOffice supplies\nPet supplies\nProperty for sale\nSporting goods\nToys and games\nBuy-and-sell groups\nPatagonia Super Pluma Gore-Tex Pro Jacket, Size Small, Lotus Green\n$200\n \n · In stock\nListed in Seattle, WA\nMessage\nDetails\nCondition\nUsed – good\nVery good condition Patagonia Super Pluma Gore-Tex Pro jacket in size Small. Color is Lotus Green.\n\nThis jacket is in very good condition. It was worn less than 10x for road cycling. Due to the bright color, there are some dirt spots. However, the functionality of the jacket is unaffected. It's a great lightweight rain shell made of the best Gore-Tex fabric you can buy. It has kept me dry on bike rides during 5+ hour rides in some of the most intense \"atmospheric river\" events in the past year.\n\nThe color is a bit hard to photograph, so I've included a stock photo as well that shows the color.\n\nPatagonia is selling this used jacket for $329 right now: https://wornwear.patagonia.com/products/mens-super-pluma-jacket_83656_ltg?color=lotus-green&size=S&condition=GRADE_A\nSeattle, WA · Location is approximate\nSeller information\nSeller details\nAlex Gui\n(7)\nHighly rated on Marketplace\nJoined Facebook in 2006\nSend seller a message\nSend\nToday's picks\nSeattle\n \n · 20 mi\n$200\nRoad Bike women 16 speed 47cm\nIssaquah, WA\nJust listed\n$250\nSpecialized Road Bike\nSeattle, WA\nJust listed\nPending\n \n·\n$12\nShimano SPD pedals\nRenton, WA\n$300\nSTP training time is here! Specialized Dolce women’s bike. Ultralight frame, carbon fiber forks.\nYelm, WA\n$200\nSpecialized road bike\nEverett, WA\n$250\nSpecialized Allez Road Bike\nLake Stevens, WA\nJust listed\n$300\nTrek Alpha 1.5\nPuyallup, WA\nJust listed\n$275\nFuji Ace 650 Kids youth Road bike 27.5\nRedmond, WA\n$250\nSpecialized Allez road bike\nEphrata, WA\n$400\nFelt Triathlon Bike\nSeattle, WA\nJust listed\n$280\nSpecialized Sequoia Comp Road Bike\nEverett, WA\n$190\nBike\nSeattle, WA\nJust listed\n$200\nSpecialized Roubaix Bike\nMill Creek, WA\n$250\nRaleigh EC 70x\nSeattle, WA\n$230\n2010 Cannondale CAAD8\nYakima, WA\n$350\nFuji Roubaix (58CM)\nSeattle, WA\n$250\nScattante w670 road bike\nSeattle, WA\n$325\nWomen’s 2009 Trek 2.1\nSeattle, WA\n$260\nRoad Bike ($260 OBO)\nSeattle, WA\n$280\nFuji Roubaix Road Bike - Size XXS (46cm) | Great Condition!\nFederal Way, WA",
+      "sellerName": "Alex Gui",
+      "detailStatus": "loaded",
+      "detailQuality": "title visible, price visible, 5 detail marker(s)",
+      "detailedAt": "2026-06-02T15:33:03.889Z",
+      "itemClassification": {
+        "include": true,
+        "type": "uncertain_possible_bike",
+        "confidence": 0.52,
+        "reason": "Has frame-size clues but needs manual verification."
+      }
+    },
+    "analysis": {
+      "category": "unknown",
+      "categoryConfidence": 0.25,
+      "material": "unknown",
+      "alphaSize": "S",
+      "brakeType": "unknown",
+      "conditionSignals": [
+        "good condition"
+      ],
+      "positiveSignals": [],
+      "riskSignals": [],
+      "issues": [],
+      "repairEstimate": {
+        "items": [],
+        "low": 0,
+        "high": 0,
+        "mid": 0,
+        "risk": "none",
+        "notes": [
+          "No explicit repair items detected; still budget for a safety check if maintenance history is unknown."
+        ]
+      },
+      "fitAssessment": {
+        "score": 55,
+        "label": "Alpha size needs verification",
+        "notes": [
+          "Estimated road-bike target: about 56cm, with personal fit variation.",
+          "Detected size S; expected roughly L. Brand sizing varies."
+        ]
+      },
+      "useCaseAssessment": {
+        "commuteScore": 45,
+        "triathlonScore": 35,
+        "trainerScore": 45,
+        "overallScore": 39.5,
+        "notes": [
+          "Unknown category; score is conservative until the bike type is verified."
+        ]
+      },
+      "summary": "Unidentified bike appears to be an unknown listing with no explicit repair issues detected. Use-case score: 40/100.",
+      "itemClassification": {
+        "include": true,
+        "type": "uncertain_possible_bike",
+        "confidence": 0.52,
+        "reason": "Has frame-size clues but needs manual verification."
+      },
+      "qualityFlags": [
+        {
+          "label": "Category uncertain",
+          "level": "warn"
+        }
+      ]
+    },
+    "comparable": {
+      "version": 3,
+      "query": "RockShox Bicycle Flavoring used bike value",
+      "profile": {
+        "identityKey": "unknown|unknown|unknown",
+        "category": "unknown",
+        "material": "unknown",
+        "brakeType": "unknown",
+        "itemType": "sparse_possible_adult_bike",
+        "tokens": {}
+      },
+      "searchUrls": [
+        "https://duckduckgo.com/?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.ebay.com/sch/i.html?_nkw=RockShox%20Bicycle%20Flavoring%20used%20bike%20value&LH_Sold=1&LH_Complete=1",
+        "https://www.bicyclebluebook.com/value-guide/search/?content=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.pinkbike.com/buysell/list/?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.facebook.com/marketplace/search/?query=RockShox+Bicycle+Flavoring+used+bike+value&exact=false&radius=25",
+        "https://offerup.com/search?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.theproscloset.com/search?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://buycycle.com/en-us/search?query=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+        "https://www.google.com/search?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value%20site%3Acraigslist.org%20bicycle",
+        "https://99spokes.com/search?query=RockShox%20Bicycle%20Flavoring%20used%20bike%20value"
+      ],
+      "observedPrices": [],
+      "estimatedMarketValueLow": 136,
+      "estimatedMarketValueHigh": 333,
+      "estimatedMarketValueMid": 235,
+      "confidence": "low",
+      "compSummary": {
+        "candidateCount": 3,
+        "nonHeuristicCount": 0,
+        "exactMatchCount": 0,
+        "strongMatchCount": 0,
+        "soldCount": 0,
+        "totalWeight": 0,
+        "sourceCounts": {
+          "heuristic": 3
+        }
+      },
+      "comparableCandidates": [
+        {
+          "title": "Heuristic midpoint estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 235,
+          "normalizedPrice": 235,
+          "matchScore": 56,
+          "weight": 0.36
+        },
+        {
+          "title": "Heuristic low estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 136,
+          "normalizedPrice": 136,
+          "matchScore": 52,
+          "weight": 0.22
+        },
+        {
+          "title": "Heuristic high estimate",
+          "sourceType": "heuristic",
+          "rawPrice": 333,
+          "normalizedPrice": 333,
+          "matchScore": 52,
+          "weight": 0.22
+        }
+      ],
+      "sources": [
+        {
+          "label": "Heuristic value model",
+          "url": "local://heuristic-value-model",
+          "snippet": "Heuristic model from category=unknown, brand=unknown, model=unknown, drivetrain=unknown, material=unknown, year=unknown; asking price is not used as a market-value anchor.",
+          "prices": [
+            136,
+            235,
+            333
+          ]
+        },
+        {
+          "label": "DuckDuckGo result 1",
+          "url": "https://duckduckgo.com/html/?q=RockShox%20Bicycle%20Flavoring%20used%20bike%20value",
+          "snippet": "--> DuckDuckGo DuckDuckGo Unfortunately, bots use DuckDuckGo too. Please complete the following challenge to confirm this search was made by a human. Select all squares containing a duck: Submit Images not loading? Please email the following code to: error-lite@duckduckgo.com Code: d4cd0dabcf4caa22ad92fab40844c786 here . //-->",
+          "prices": []
+        }
+      ],
+      "notes": [
+        "No matching local/manual comps were found; estimate leans heavily on identity-based heuristic and search links.",
+        "0 non-heuristic comparable(s) used after source weighting and outlier checks; confidence is low.",
+        "Active asking comps are discounted toward likely sale value; retailer/certified-used prices are discounted because they include service/warranty margin.",
+        "Heuristic model from category=unknown, brand=unknown, model=unknown, drivetrain=unknown, material=unknown, year=unknown; asking price is not used as a market-value anchor."
+      ],
+      "fetchedAt": "2026-05-28T08:09:53.731Z"
+    },
+    "score": {
+      "total": 34,
+      "rawTotal": 34,
+      "label": "Likely pass",
+      "dealGrade": "bad-value",
+      "dealLabel": "Poor value",
+      "dealRatio": 1.47,
+      "valueScore": 10,
+      "useFitScore": 40,
+      "sizeFitScore": 55,
+      "repairScore": 95,
+      "riskScore": 82,
+      "effectiveCostLow": 200,
+      "effectiveCostHigh": 200,
+      "effectiveCostMid": 200,
+      "marketValueForScoring": 136,
+      "estimatedSavingsLow": -64,
+      "estimatedSavingsMid": -64,
+      "estimatedSavingsHigh": 133,
+      "scoreCaps": [
+        {
+          "cap": 82,
+          "reason": "market value is heuristic-only with no matching comps"
+        },
+        {
+          "cap": 72,
+          "reason": "bike category is uncertain"
+        }
+      ],
+      "reasons": [
+        "No standout strengths detected; ranking is mostly conservative."
+      ],
+      "cautions": [
+        "Poor value: repair-adjusted cost is high versus weighted market comps.",
+        "Fit uncertainty: Alpha size needs verification.",
+        "Comparable-value confidence is low; manually inspect included search links."
+      ],
+      "questionsForSeller": [
+        "What is the exact frame size, and how tall was the rider?",
+        "Is the bike currently rideable and safe to test ride?",
+        "Any crashes, frame cracks, dents, or carbon damage?",
+        "When were the chain, tires, brake pads, and cables last replaced?",
+        "Do the gears shift through every gear and do both brakes work well?",
+        "Can you share the serial number or proof of ownership before meeting?",
+        "Would clip-on aero bars fit safely on the handlebar, and is the fit comfortable in an aero position?"
+      ],
+      "buyerBucket": {
+        "id": "likely_pass",
+        "label": "Likely pass",
+        "rank": 0,
+        "reason": "Poor value, repair risk, or use-case mismatch."
+      },
+      "buyerPriority": 34
+    },
+    "curation": {
+      "status": "undecided",
+      "carriedForward": false
+    }
+  }
+]

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+browser-profile/
+playwright-report/
+test-results/
+.DS_Store
+
+# Local runtime artifacts. Keep templates/docs, ignore personal data and scrape output.
+data/state.json
+data/preferences.json
+data/listings.json
+data/research-cache.json
+data/market-comps.json
+data/listing-curation.json
+reports/*.html
+reports/*.md
+!data/manual-listings.txt

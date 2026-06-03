@@ -1,0 +1,4 @@
+# Optional fallback input.
+# Paste one Facebook Marketplace listing URL per line, then run `npm run start`.
+# Lines starting with # are ignored.
+https://www.facebook.com/marketplace/item/1557102742426314/

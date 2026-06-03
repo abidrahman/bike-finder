@@ -1,0 +1,13 @@
+{
+  "_instructions": "Optional: paste real comparable bikes here. Prefer sold/completed prices when available. Active asking prices are automatically discounted before scoring.",
+  "comps": [
+    {
+      "title": "Example: 2019 Trek Domane AL 3 Shimano Sora",
+      "price": 650,
+      "status": "sold",
+      "source": "ebay_sold",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=2019+Trek+Domane+AL+3&LH_Sold=1&LH_Complete=1",
+      "notes": "Delete or replace this example before relying on manual comps."
+    }
+  ]
+}

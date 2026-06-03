@@ -1,0 +1,24 @@
+{
+  "locationLabel": "Seattle",
+  "radiusMiles": 15,
+  "minBudget": 50,
+  "maxBudget": 500,
+  "riderHeightInches": 70,
+  "commuteDistanceMiles": 10,
+  "primaryUsages": [
+    "triathlon",
+    "road"
+  ],
+  "mechanicalComfort": "basic",
+  "repairTolerance": "minor",
+  "includeNeedsWork": true,
+  "maxListings": 300,
+  "firstRunLookbackDays": 2,
+  "searchTerms": [
+    "triathlon bike",
+    "road bike"
+  ],
+  "enableWebResearch": true,
+  "maxWebResearchQueries": 500,
+  "rescoreSeenListings": true
+}
